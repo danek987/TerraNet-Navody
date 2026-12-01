@@ -17,6 +17,12 @@
   - [Prvá úloha v ClickUpe](clickup/README.md)
   - [Prepojenie úlohy s GitHub Issue](clickup/github-issues/README.md)
 
+## Pracovné podklady k prototypu
+
+- [Meranie parametrov pôdy](podklady/meranie-pody/README.md) – pripraví Artur.
+- [Spracovanie údajov zo senzorov](podklady/spracovanie-udajov/README.md) – pripraví Daniil.
+- [Prenos údajov a súčiastky](podklady/prenos-a-suciastky/README.md) – pripraví Daniel.
+
 ## Stretnutia
 
 - [Záznamy zo stretnutí](stretnutia/README.md) – dohody a ďalšie kroky tímu.

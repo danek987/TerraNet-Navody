@@ -23,3 +23,11 @@ permalink: /stretnutia/
 - Žiaci pripravia zoznam navrhovaných súčiastok a tabuľku ich cien.
 - Spôsob spracovania údajov zatiaľ zostáva otvorený.
 - Git a manažment zatiaľ otvorený
+
+## Stretnutie 1. 12. 2026
+
+- Pripravíme prehľad parametrov pôdy, ktoré by sa dali merať. Pri každom uvedieme, ako sa meria a aký snímač treba.
+- V januári dohodneme, čo má byť hotové a čo ukážeme na polročnej prezentácii vo februári.
+- Tabuľka súčiastok, bloková schéma a spôsob spracovania údajov zostávajú otvorené.
+- Termín a miesto prezenčného stretnutia zatiaľ nie sú dohodnuté.
+- Poznámka k ďalšiemu stretnutiu – Lukan.
