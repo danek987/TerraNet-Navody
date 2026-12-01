@@ -10,5 +10,8 @@ permalink: /podklady/meranie-pody/
 
 ## Na čo sa zamerať
 
-- Ktoré parametre pôdy má zmysel merať.
-- Ako ich merať a aké snímače treba.
+- Ktoré parametre pôdy merať a ako?
+- Aké snímače použiť a ako ich zapojiť?
+- Ako naprogramovať odčítanie údajov na vybranej doske (asi ESP32)?
+- Ako meranie overiť a prípadne kalibrovať?
+- Pridať obrázky a odkazy na použité zdroje.

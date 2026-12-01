@@ -10,5 +10,8 @@ permalink: /podklady/spracovanie-udajov/
 
 ## Na čo sa zamerať
 
-- Ako prijať a uložiť merania zo senzorov.
-- Ako zobraziť výsledky v grafe.
+- Aké máme možnosti príjmu údajov a kde ich budeme prijímať?
+- Čo má obsahovať jedno meranie?
+- Ako prijaté údaje skontrolovať a uložiť?
+- Ako ich zobraziť v grafe a overiť na skúšobných dátach?
+- Pridať obrázky a odkazy na použité zdroje.

@@ -10,6 +10,8 @@ permalink: /podklady/prenos-a-suciastky/
 
 ## Na čo sa zamerať
 
-- Porovnať dva uzly cez LoRa a jeden uzol so SIM.
-- Pripraviť jednoduché blokové schémy.
-- Zostaviť zoznam súčiastok a orientačných cien.
+- Ako bude vyzerať bloková schéma pre LoRa a pre SIM?
+- Kedy sa hodí ktorý variant a ako overiť dosah alebo pokrytie?
+- Aké súčiastky potrebujeme a koľko stoja vrátane prípadných mesačných poplatkov?
+- Ako overiť prvý prenos v teréne?
+- Pridať obrázky a odkazy na použité zdroje.
