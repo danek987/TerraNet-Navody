@@ -19,7 +19,7 @@ permalink: /podklady/prenos-a-suciastky/
 | Kedy dáva zmysel? | Pri škole vieme umiestniť napájaný prijímač a zo sondy k nemu prejde rádiová správa. | Pri pozemku nemáme kam dať prijímač a modem na mieste spoľahlivo odošle dáta. |
 | Ako sa údaje dostanú do grafu? | Doska pri sonde pošle správu do prijímača. Notebook ju cez USB prečíta a odovzdá programu, ktorý napĺňa databázu a graf. Graf môže bežať lokálne. | Stanica pošle správu cez mobilnú sieť na server. Server ju uloží do databázy a z nej ju načíta graf. |
 | Čo rozhodne v teréne? | Výsledok skúšky na trase medzi sondou a prijímačom. Dosah ovplyvňuje terén, prekážky a výška antén. | Výsledok skúšky s konkrétnym modemom a SIM na mieste sondy. Mapa pomôže vybrať operátora. |
-| Koľko stojí prenos? | Za priamy rádiový spoj neplatíme. Ak chceme graf na internete, pripojenie potrebuje prijímacia strana. | SIM 4 €, dátový balík a prípadný hosting podľa dohodnutého riešenia. |
+| Koľko stojí prenos? | Za priamy rádiový spoj neplatíme. Ak chceme graf na internete, pripojenie potrebuje prijímacia strana. | SIM stojí 4 € v 4ke alebo 5 € v Telekome. Dátový balík a prípadný hosting závisia od zvoleného riešenia. |
 
 Zápis z 24. 11. uvádza **dva senzory cez LoRa alebo jedno zariadenie so SIM**. Na prvú ukážku navrhujem LoRa s jednou sondou, ak máme kam dať prijímač. Ak majú obe sondy merať na rôznych miestach v teréne, rátajme s dvoma vysielačmi a spoločným prijímačom. V januári si potvrdíme, čo z toho má byť na februárovej prezentácii. [Záznamy zo stretnutí](../../stretnutia/README.md)
 
@@ -49,7 +49,7 @@ Zápis z 24. 11. uvádza **dva senzory cez LoRa alebo jedno zariadenie so SIM**.
 
 [![4G. Po odčítaní sondy sa modem prihlási do siete. Ak spoj funguje, odošle meranie na server. Keď server potvrdí uloženie, záznam môžeme zobraziť v grafe. Výpadok siete a odmietnutie správy sa riešia samostatne.](./schema-sim.png)](./schema-sim.png)
 
-**Kandidátom je Waveshare ESP32-S3 A7670E 4G.** Doska má LTE Cat‑1 modem a napájanie cez 5 V USB. Pred skúškou pripravíme aktívnu SIM s dátami, pripojíme LTE anténu a overíme prístup k serveru cez mobilné dáta. Modem podporuje LTE pásma B1, B3, B5, B7, B8 a B20. Pokrytie závisí aj od toho, ktoré pásmo operátor v danom mieste používa. [Waveshare](https://www.waveshare.com/ESP32-S3-A7670E-4G.htm) · [Mapa pokrytia 4ka](https://www.4ka.sk/podpora/mapa-pokrytia/) · [Mapa pokrytia operátorov](https://mapypokrytia.teleoff.gov.sk/)
+**Kandidátom je Waveshare ESP32-S3 A7670E 4G.** Doska má LTE Cat‑1 modem a napájanie cez 5 V USB. Pred skúškou pripravíme aktívnu SIM s dátami, pripojíme LTE anténu a overíme prístup k serveru cez mobilné dáta. Modem podporuje LTE pásma B1, B3, B5, B7, B8 a B20. Pokrytie závisí aj od toho, ktoré pásmo operátor v danom mieste používa. [Waveshare](https://www.waveshare.com/ESP32-S3-A7670E-4G.htm) · [Mapa pokrytia 4ka](https://www.4ka.sk/podpora/mapa-pokrytia/) · [Mapa pokrytia Telekomu](https://www.telekom.sk/mapa) · [Mapa pokrytia operátorov](https://mapypokrytia.teleoff.gov.sk/)
 
 - **Modem sa neprihlási alebo nemá dáta.** Najprv skontrolujeme anténu, napájanie, aktiváciu SIM a PIN. Ak je modem v sieti, ale dáta nejdú, skontrolujeme dátový balík a APN, teda nastavenie prístupu na internet od operátora. Pri slabom signáli skúsime inú polohu antény alebo inú SIM.
 - **Dáta fungujú, server odpoveď nedal.** Skontrolujeme adresu, dostupnosť servera z mobilnej siete a nastavenie HTTPS. Pri dočasnom výpadku navrhujem nechať meranie medzi neodoslanými a skúsiť ho neskôr s rovnakým ID záznamu. Ak server oznámi chybný formát, opravíme príčinu pred ďalším pokusom.
@@ -79,9 +79,14 @@ Orientačné ceny s DPH z **2. 12. 2026**. Na stole stačí jedna sonda, vodiče
 | Zostava na stôl | Čo kupujeme | Súčiastky | S uvedenou dopravou |
 |---|---|---:|---:|
 | **LoRa, jedna sonda** | 2 dosky s anténami, sonda a sada vodičov z Techfunu | 65,20 € | **65,20 €** |
-| **4G, jedna sonda** | Doska a vodiče z Elecomu, sonda z Techfunu, SIM z 4ky | 54,45 € | **61,70 €** |
+| **4G, jedna sonda · 4ka** | Doska a vodiče z Elecomu, sonda z Techfunu, SIM z 4ky | 54,45 € | **61,70 €** |
+| **4G, jedna sonda · Telekom** | Rovnaká doska, vodiče a sonda, SIM Easy kúpená v predajni | 55,45 € | **62,70 €** |
 
-Pri 4G zahŕňa cena SIM štartovací kredit 4 € a skúšobný 1 GB na 30 dní. Po skúške si overíme cenu pre konkrétny program. Pri GIGA s obnovou 4ka uvádza **2,50 € za 1 GB na 30 dní** a v prehľade balíkov pre SLOBODA uvádza aj **2 € so SMART platbou**. Do odhadu prevádzky rátame 2,50 € podľa podmienok balíka. SIM bez balíka sa môže účtovať podľa spotreby. Hosting servera nechávame otvorený podľa riešenia webovej skupiny. [4ka SIM](https://www.4ka.sk/pausaly/mobilne-sluzby/4ka-sim-karta/) · [GIGA s obnovou](https://www.4ka.sk/giga-s-obnovou/) · [Dátové balíky 4ka](https://www.4ka.sk/datove-baliky/)
+**4ka.** Cena SIM zahŕňa štartovací kredit 4 € a skúšobný 1 GB na 30 dní. Po skúške si overíme cenu pre konkrétny program. Pri GIGA s obnovou 4ka uvádza **2,50 € za 1 GB na 30 dní** a v prehľade balíkov pre SLOBODA uvádza aj **2 € so SMART platbou**. Do odhadu prevádzky rátame 2,50 € podľa podmienok balíka. [4ka SIM](https://www.4ka.sk/pausaly/mobilne-sluzby/4ka-sim-karta/) · [GIGA s obnovou](https://www.4ka.sk/giga-s-obnovou/) · [Dátové balíky 4ka](https://www.4ka.sk/datove-baliky/)
+
+**Telekom Easy.** Fyzická SIM s novým číslom stojí **5 €** a zahŕňa úvodný kredit **5 €** s platnosťou 30 dní. Balík **1 GB na 30 dní stojí 3 €** a pri dostatku kreditu sa automaticky obnovuje. Pred skúškou overíme jeho aktiváciu v Telekom aplikácii. Easy je tu alternatíva pre 4G modem A7670E. Telekom IoT Low Power z tímového návrhu je služba pre NB‑IoT. [Telekom Easy](https://www.telekom.sk/volania/easy) · [Cenník balíka](https://www.telekom.sk/dcpublic/Elektronicke%20brozury%20spolocny%20cennik%20cast%20A%20-%20platny%20od%2027.10.2026.pdf#page=30)
+
+Pri oboch SIM kartách sledujeme platnosť kreditu a balíka. Prípadný hosting naceníme podľa riešenia webovej skupiny.
 
 <details markdown="block">
 <summary><strong>Položky a ponuky</strong> · dosky, sonda, vodiče, kryt, napájanie a SIM</summary>
@@ -97,6 +102,8 @@ Ceny sú za kus alebo sadu. Stĺpec **Najlacnejšie** porovnáva uvedené ponuky
 | Vonkajšia krabička s priechodkou | 1 / 1 | **3,61 €** Drôtik-elektro | [7,40 € krabička](https://techfun.sk/produkt/emos-rozvodna-krabica-sez-acidur-6455-11p-ip67-4x-pg16-so-svorkami/) + [0,18–0,95 € priechodka](https://techfun.sk/produkt/prechodky-pre-kable-cierne-rozne-velkosti-ip68/) | — | [3,35 € krabička](https://www.drotik-elektro.sk/arduino-platforma/1442-plastova-priemyselna-krabicka-ip65.html) + [0,26 € PG7](https://www.drotik-elektro.sk/arduino-platforma/121741-pg7-kablova-vodotesna-prichytka-3-6-5-mm-seda.html) | — | — |
 | USB powerbanka, 10 000 mAh | 1 / 1 | **15,99 €** Alza | [cca 19 €](https://techfun.sk/produkt/emos-powerbanka-betaq-10-000-20-000-mah-225-w-cierna/) | — | — | [15,99 €](https://m.alza.sk/alzapower-onyx-gen2-10000-mah-power-delivery-22-5-w-cierna-d12907561.htm) | — |
 | Štartovacia SIM karta | — / 1 | **4 €** 4ka | — | — | — | — | [4 €](https://www.4ka.sk/pausaly/mobilne-sluzby/4ka-sim-karta/) |
+
+Alternatívou k SIM v tabuľke je fyzická [Telekom Easy za 5 €](https://www.telekom.sk/volania/easy). Do zostavy kupujeme jednu kartu podľa pokrytia na pozemku.
 
 - **Pripojenie sondy.** S Arturom overíme napájacie napätie sondy, výstupný rozsah a voľný analógový vstup (ADC) konkrétnej dosky. Vyberieme vodiče podľa konektorov. Pri LilyGO predajca uvádza nespájkované lišty v balení, preto môže byť potrebná spájkovačka. [Meranie pôdy](../meranie-pody/README.md) · [LILYGO](https://wiki.lilygo.cc/products/t3-series/t3-lora32/)
 - **Napájanie.** Na stole použijeme USB napájanie. V teréne overíme, či powerbanka vydrží pripájanie modemu aj prestávku medzi meraniami. Niektoré powerbanky sa pri malom odbere vypnú. Výdrž odmeriame na celej stanici.
@@ -116,6 +123,8 @@ Pri objednávke rátame s platbou vopred a výdajným miestom, kde je dostupné.
 | LoRa, lacnejší kryt | Dosky, sonda a vodiče z Techfunu, kryt a priechodka z Drôtik-elektro, powerbanka z Alzy | 86,65 € + doprava Drôtik-elektro |
 | 4G, zoskupený nákup | Doska a vodiče z Elecomu, sonda, kryt, priechodka a powerbanka z Techfunu, SIM z 4ky | cca 88,28–89,05 € |
 | 4G, lacnejší kryt | Doska a vodiče z Elecomu, sonda z Techfunu, kryt a priechodka z Drôtik-elektro, powerbanka z Alzy, SIM z 4ky | 83,15 € + doprava Drôtik-elektro |
+
+Pri kúpe Telekom Easy v predajni pripočítame k obom 4G variantom v tabuľke **1 €**. Zoskupený nákup tak vychádza na **89,28–90,05 €** a nákup s lacnejším krytom na **84,15 € + doprava Drôtik-elektro**. Ak si SIM objednáme kuriérom, cenu doručenia overíme pri objednávke.
 
 Pri lacnejšom kryte sa úspora oproti zoskupenému nákupu oplatí overiť podľa dopravy v košíku. Ak máme vlastnú powerbanku, odpadne jej cena a pri samostatnej objednávke aj doprava z Alzy.
 
@@ -138,7 +147,7 @@ Pri lacnejšom kryte sa úspora oproti zoskupenému nákupu oplatí overiť pod�
 
 1. **Skúšobná správa.** Dohodneme ID stanice, jedinečné ID merania, čas, hodnotu a jednotku. Na rádiový test stačí známa hodnota s poradovým číslom. Pri LoRa ju najprv skontrolujeme v sériovom monitore a pri 4G v zázname na serveri.
 2. **LoRa na trase.** Prijímač necháme v plánovanom mieste a pošleme po 20 správ z krátkej vzdialenosti a z plánovanej polohy sondy. Ak trasa umožňuje, pridáme body okolo 50 a 100 m. Zapíšeme výšku antén, prekážky a počet jedinečných správ. Odstup medzi správami nastavíme podľa ich dĺžky a podmienok pre zvolený kanál.
-3. **4G na mieste sondy.** S vybraným modemom a SIM pošleme 20 správ. Zapíšeme operátora, či sa modem prihlásil do LTE a koľko jedinečných správ sa uložilo na serveri.
+3. **4G na mieste sondy.** S vybraným modemom a SIM pošleme 20 správ. Zapíšeme operátora, či sa modem prihlásil do LTE a koľko jedinečných správ sa uložilo na serveri. Ak máme obe SIM, porovnáme 4ku a Telekom na rovnakom mieste s tou istou doskou a anténou.
 4. **Vyhodnotenie.** Ako prvú hranicu navrhujeme **aspoň 19 z 20 správ** z plánovaného miesta. Pri slabšom výsledku zmeníme jednu vec, napríklad polohu antény alebo operátora, a pokus zopakujeme. Pre pravidelný zber vyskúšame prenos aj v ďalšom čase. Pri dvoch vysielačoch vyhodnotíme počet správ z každej stanice zvlášť.
 5. **Meranie v grafe.** Pripojíme sondu a porovnáme suchú a navlhčenú pôdu. V databáze nájdeme záznam podľa ID a v grafe skontrolujeme bod s rovnakým časom a hodnotou. Pokiaľ sonda nemá kalibráciu, použijeme označenie surovej hodnoty alebo mV podľa zapojenia. Chýbajúcu správu zaznamenáme ako výpadok. Ak posielame meranie znova, v databáze má zostať len jeden záznam s daným ID.
 
