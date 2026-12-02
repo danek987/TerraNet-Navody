@@ -146,6 +146,18 @@ body {
   border-left-color: var(--border);
 }
 
+.markdown-body blockquote.terranet-note {
+  padding: 12px 16px;
+  color: var(--text);
+  background: var(--panel-hover);
+  border-left: 4px solid var(--link);
+  border-radius: 0 6px 6px 0;
+}
+
+.markdown-body blockquote.terranet-note > :last-child {
+  margin-bottom: 0;
+}
+
 .markdown-body table tr {
   background-color: var(--panel);
 }
