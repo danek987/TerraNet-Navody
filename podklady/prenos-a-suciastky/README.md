@@ -64,7 +64,17 @@ Zápis z 24. 11. uvádza **dva senzory cez LoRa alebo jedno zariadenie so SIM**.
 </details>
 
 <details markdown="block">
-<summary><strong>Ďalšie možnosti</strong> · NB‑IoT z tímového návrhu a skúška cez Wi‑Fi</summary>
+<summary><strong>Ďalšie možnosti</strong> · Telekom M2M, NB‑IoT a skúška cez Wi‑Fi</summary>
+
+**Telekom M2M Universal** je ponuka pre zariadenia z tímového podkladu. Podporuje 4G/LTE, preto ju môžeme zvážiť pre dosku Waveshare s modemom A7670E. Telekom ju ponúka firmám. Pred objednaním si overíme, či ju vie aktivovať škola, akú SIM dostaneme a či sa s nastavením od operátora dostaneme na náš server. [Tímový podklad](../Projekt%20%281%29%20%281%29.docx) · [Ponuka Telekom M2M](https://www.telekom.sk/biznis/stredne-velke-firmy/iot-konektivita)
+
+| Balík Telekom M2M Universal | Dáta za mesiac | Mesačne s DPH |
+|---|---:|---:|
+| M2M Data 100 MB | 100 MB | 3,06 € |
+| M2M Data 200 MB | 200 MB | 3,58 € |
+| M2M Data 500 MB | 500 MB | 4,10 € |
+
+Cenník uvádza aktivačný poplatok **1,23 €** a po vyčerpaní balíka **0,5125 € za ďalší MB**. Do spotreby sa počítajú prijaté aj odoslané dáta. Pred výberom balíka zmeriame spotrebu pri plánovanom intervale merania vrátane pripájania a opakovaných pokusov. [Cenník M2M Universal](https://www.telekom.sk/dcpublic/Cennik%20M2M%20Universal.pdf#page=1)
 
 **NB‑IoT** sa oplatí preskúmať, ak budeme potrebovať batériovú stanicu s malým objemom dát. Tím navrhol Telekom IoT Low Power S, ktorý stojí **1,59 € mesačne s DPH** za **250 kB**. Nacenený A7670E podporuje LTE Cat‑1, takže pri NB‑IoT potrebujeme inú dosku alebo modem s podporou NB‑IoT. Pred výberom si overíme aktiváciu pre školu, pokrytie na pozemku, možnosť prístupu na náš server a celú cenu vrátane hardvéru. Otestujeme spotrebu dát vrátane prihlasovania a opakovaných pokusov. [Tímový podklad](../Projekt%20%281%29%20%281%29.docx) · [Telekom IoT Low Power](https://www.telekom.sk/biznis/stredne-velke-firmy/iot-konektivita)
 
