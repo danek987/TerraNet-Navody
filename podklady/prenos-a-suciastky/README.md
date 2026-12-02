@@ -14,13 +14,13 @@ TerraNet má dostať meranie vlhkosti pôdy zo stanice na pozemku do počítača
 
 ![Pôdna sonda je pripojená k vysielaču LoRa. Druhá doska LoRa prijíma správy a cez USB ich posiela do notebooku.](./schema-lora.png)
 
-Dve rovnaké dosky LilyGO LoRa32. Prvá číta sondu a vysiela, druhá prijíma. Prvý pokus stačí zaznamenať cez USB v notebooku. Druhú sondu možno neskôr pridať aj k prijímacej doske. [Dokumentácia a príklady LILYGO](https://wiki.lilygo.cc/products/t3-series/t3-lora32/)
+Na prvý test použijeme dve dosky LilyGO LoRa32 a jednu sondu. Vysielač číta sondu a prijímač zapisuje správy cez USB do notebooku. Ak majú podľa zápisu merať obe stanice, k prijímacej doske pridáme druhú sondu a v zázname odlíšime merania podľa ID stanice. Podklady uvádzajú aj dosku Heltec LoRa 32 V3 v pásme 868 MHz. [Zápis zo stretnutia](../../stretnutia/README.md#stretnutie-24112026) · [Podklad k prenosu](../Projekt%20%281%29%20%281%29.docx) · [Dokumentácia LILYGO](https://wiki.lilygo.cc/products/t3-series/t3-lora32/)
 
 ### B. Mobilná sieť 4G so SIM kartou
 
 ![Pôdna sonda je pripojená k ESP32 s 4G modemom a SIM kartou. Stanica posiela správy cez sieť operátora na server.](./schema-sim.png)
 
-Jedna doska ESP32 so zabudovaným LTE modemom a dátovou nanoSIM posiela údaje na skúšobný server, napríklad cez HTTPS. Adresu príjmu a formát správy dohodneme s [Daniilom](../spracovanie-udajov/README.md). [Dokumentácia Waveshare](https://docs.waveshare.com/ESP32-S3-SIM7670G-4G)
+Jedna doska ESP32 so zabudovaným LTE modemom a dátovou nanoSIM posiela údaje na skúšobný server, napríklad cez HTTPS. Adresu príjmu a formát správy dohodneme s [Daniilom](../spracovanie-udajov/README.md). [Dokumentácia Waveshare](https://docs.waveshare.com/ESP32-S3-A7670E-4G)
 
 ## Porovnanie variantov
 
@@ -31,7 +31,11 @@ Jedna doska ESP32 so zabudovaným LTE modemom a dátovou nanoSIM posiela údaje 
 | Čo overíme | Úspešnosť prenosu na reálnej trase. Terén, prekážky a výška antén sa líšia podľa miesta. | Pokrytie podľa mapy a doručenie správ zo samotného modemu priamo na pozemku. |
 | Poplatok za prenos | 0 € pri priamom spoji. | Približne 2–2,50 € za 30 dní a 1 GB podľa spôsobu platby a podmienok programu. |
 
-Na lokálnu ukážku začneme s LoRa. Ak má byť príjem vzdialený alebo LoRa nepokryje potrebnú trasu, vyskúšame 4G na rovnakom mieste. [Mapa pokrytia 4ka](https://www.4ka.sk/podpora/mapa-pokrytia/) · [Mapa pokrytia O2](https://www.o2.sk/podpora/siet-a-pokrytie/) · [Dátový balík 4ka GIGA](https://www.4ka.sk/giga-s-obnovou/)
+Na lokálnu ukážku navrhujeme začať s LoRa. Pre vzdialený príjem vyberieme mobilnú sieť podľa pokrytia a požiadaviek na napájanie. [Mapa pokrytia 4ka](https://www.4ka.sk/podpora/mapa-pokrytia/) · [Mapa pokrytia O2](https://www.o2.sk/podpora/siet-a-pokrytie/) · [Dátový balík 4ka GIGA](https://www.4ka.sk/giga-s-obnovou/)
+
+### NB‑IoT z tímových podkladov
+
+NB‑IoT je možnosť pre batériovú stanicu, ktorá posiela malé množstvo dát. Telekom uvádza balík IoT Low Power S s 250 kB za **1,59 € mesačne s DPH**. Cenová tabuľka nižšie počíta s **LTE Cat‑1 a kartou 4ka**. Ak tím vyberie NB‑IoT, pred nákupom overíme pokrytie na pozemku, možnosť aktivácie programu pre školu a objem dát vrátane réžie prenosu. Naceníme dosku s modemom podporujúcim NB‑IoT. [Tímový podklad](../Projekt%20%281%29%20%281%29.docx) · [Telekom IoT Low Power](https://www.telekom.sk/biznis/stredne-velke-firmy/iot-konektivita)
 
 ## Súčiastky a orientačný rozpočet
 
@@ -47,7 +51,9 @@ Ceny s DPH z 2. 12. 2026 za kus alebo sadu. Stĺpec **Najlacnejšie** porovnáva
 | USB powerbanka, 10 000 mAh | 1 / 1 | **15,99 €** Alza | [cca 19 €](https://techfun.sk/produkt/emos-powerbanka-betaq-10-000-20-000-mah-225-w-cierna/) | — | — | [15,99 €](https://m.alza.sk/alzapower-onyx-gen2-10000-mah-power-delivery-22-5-w-cierna-d12907561.htm) | — |
 | Štartovacia SIM karta | — / 1 | **4 €** 4ka | — | — | — | — | [4 €](https://www.4ka.sk/pausaly/mobilne-sluzby/4ka-sim-karta/) |
 
-Rozmer krabičky vyberieme podľa dosky a napájania, priechodku podľa priemeru kábla. Krabička z Techfunu má vstavané vývodky pre hrubšie káble. V rozpočte je aj samostatná priechodka pre tenší kábel sondy. Voľbu sondy ešte zladíme s [Arturom](../meranie-pody/README.md).
+Rozpočet je na krátku skúšku s jednou sondou na variant. Ak budú pri LoRa merať obe stanice, samotná druhá skúšobná sonda pridá **1,50 €**. Napájanie a kryt druhej stanice závisia od jej umiestnenia.
+
+Lacnejšiu krabičku IP65 použijeme pri krátkej skúške v suchu. Pre dlhodobé nasadenie TerraGuard navrhuje krytie **aspoň IP66**, utesnené priechodky a solárne napájanie s batériou. Pri krabičke z Techfunu je v rozpočte samostatná priechodka pre tenší kábel sondy. Finálnu sondu a jej kalibráciu zladíme s Arturom. [Koncept TerraGuard](../terraguard-projektova-dokumentacia.docx) · [Návrh zemnej sondy a kalibrácie](../zemny-senzor-parametrov-pody.pdf) · [Meranie pôdy](../meranie-pody/README.md)
 
 ### Doprava na Slovensko
 
@@ -76,9 +82,9 @@ Pri LoRa sa tri obchody oplatia oproti dvom, ak je doprava z Drôtik-elektro **p
 ## Prvý test prenosu
 
 1. **Overíme príjem na stole.** Najprv odošleme pár správ s poradovým číslom a pevnou hodnotou. LoRa správu skontrolujeme v sériovom monitore na notebooku a 4G správu v zázname na skúšobnom serveri.
-2. **LoRa v teréne.** Prijímač necháme v plánovanom mieste. Z 50 m, 100 m a z plánovanej polohy sondy pošleme po 20 očíslovaných správ. Zaznamenáme prekážky, výšku antén a počet jedinečných prijatých správ. Na oboch doskách použijeme rovnaké nastavenia rádia v pásme 868 MHz.
+2. **LoRa v teréne.** Prijímač necháme v plánovanom mieste. Z 50 m, 100 m a z plánovanej polohy sondy pošleme po 20 očíslovaných správ. Zaznamenáme prekážky, výšku antén a počet jedinečných prijatých správ. Na oboch doskách použijeme rovnaké nastavenia rádia v pásme 868 MHz. Medzi správami dodržíme odstup podľa povolenej doby vysielania pre zvolený kanál.
 3. **4G v teréne.** Na plánovanom mieste sondy overíme mapu pokrytia a prihlásenie modemu do LTE. Cez mobilné dáta pošleme 20 očíslovaných správ a ich príjem overíme na serveri.
-4. **Vyhodnotíme pokus.** Predbežný cieľ je aspoň 19 z 20 jedinečných správ (95 %) z plánovaného miesta sondy. Potom pripojíme sondu a skontrolujeme, že dorazia aj jej skutočné hodnoty.
+4. **Vyhodnotíme pokus.** Predbežný cieľ je aspoň 19 z 20 jedinečných správ (95 %) z plánovaného miesta sondy. Potom pripojíme sondu a skontrolujeme, že dorazia aj jej hodnoty zo suchej a navlhčenej pôdy. Presnosť merania overíme samostatnou kalibráciou.
 
 | Variant a miesto | Vzdialenosť alebo operátor | Podmienky | Odoslané | Prijaté | Úspešnosť |
 |---|---|---|---:|---:|---:|
