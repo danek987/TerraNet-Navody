@@ -187,3 +187,33 @@ body {
 .markdown-body details > ol > li::marker {
   content: counter(terranet-step) ". ";
 }
+
+.markdown-body .terranet-nav ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.markdown-body .terranet-nav li {
+  margin: 0;
+}
+
+.markdown-body .terranet-nav a {
+  display: grid;
+  min-height: 48px;
+  place-items: center;
+  padding: 8px 12px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.markdown-body .terranet-nav a:hover {
+  background: var(--panel-hover);
+  border-color: var(--link);
+}
