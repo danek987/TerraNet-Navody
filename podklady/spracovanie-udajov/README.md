@@ -16,6 +16,8 @@ Prijaté meranie treba skontrolovať, uložiť a zobraziť v grafe. Ukážeme dv
 | Ako vznikne graf | Skript nakreslí graf z `data.csv`. | Server zobrazí graf na webovej stránke. |
 | Čo musí bežať | Program pri prijímači. | Server, napríklad na Raspberry Pi, školskom počítači alebo hostingu. |
 
+[Ukážka od merania po graf](ukazka-merania/README.md)
+
 ## Ako spracovanie funguje
 
 [![Cesta prijatého merania cez kontrolu údajov a duplikátov do uloženia a grafu.](./schema-spracovanie.png)](./schema-spracovanie.png)
