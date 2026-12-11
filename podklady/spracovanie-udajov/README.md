@@ -4,9 +4,18 @@ permalink: /podklady/spracovanie-udajov/
 
 # Spracovanie údajov zo senzorov
 
-[Späť na úvod TerraNetu](../../README.md)
+[Späť na podklady](../README.md) · [Úvod TerraNetu](../../README.md)
 
 Prijaté meranie treba skontrolovať, uložiť a zobraziť v grafe. Ukážeme dva jednoduché spôsoby. **CSV súbor** na notebooku zodpovedá ceste cez LoRa a **databáza SQLite** na serveri ceste cez mobilnú sieť. Oba používajú rovnaký formát merania a rovnakú kontrolu, takže sa dajú neskôr vymeniť alebo kombinovať. Nadväzuje na stránku [Prenos údajov a súčiastky](../prenos-a-suciastky/README.md).
+
+<nav class="terranet-nav" aria-label="Časti podkladu">
+  <ul>
+    <li><a href="#cesta-merania">Cesta merania</a></li>
+    <li><a href="#format-spravy">Formát správy</a></li>
+    <li><a href="#ukladanie">Kontrola a uloženie</a></li>
+    <li><a href="#vykreslenie">Graf</a></li>
+  </ul>
+</nav>
 
 | | CSV súbor na notebooku | Databáza SQLite na serveri |
 |---|---|---|
@@ -18,11 +27,15 @@ Prijaté meranie treba skontrolovať, uložiť a zobraziť v grafe. Ukážeme dv
 
 [Ukážka od merania po graf](ukazka-merania/README.md)
 
+<a id="cesta-merania"></a>
+
 ## Ako spracovanie funguje
 
 [![Cesta prijatého merania cez kontrolu údajov a duplikátov do uloženia a grafu.](./schema-spracovanie.png)](./schema-spracovanie.png)
 
 Kontrola a uloženie sú pri oboch možnostiach rovnaké. Neplatné meranie sa zahodí aj s dôvodom. Opakované doručenie už uloženého merania sa nezapíše druhýkrát. Na konci treba overiť, že sa meranie v grafe naozaj zobrazilo.
+
+<a id="format-spravy"></a>
 
 ## Čo obsahuje jedno meranie
 
@@ -48,11 +61,15 @@ Polia a rozsahy sú príklad. Skutočný zoznam závisí od senzorov na stanici,
 
 </blockquote>
 
+<a id="ukladanie"></a>
+
 ## Ako údaje skontrolovať a uložiť
 
 - **Kontrola.** Funkcia `skontroluj()` v súbore `meranie.py` overí, že nechýba žiadne pole, stanica existuje, `msg_id` a čas majú správny tvar a hodnoty sú v povolenom rozsahu.
 - **Duplikáty.** Meranie s rovnakou dvojicou `station` + `msg_id` sa neuloží znova. V databáze to zaistí kľúč tabuľky.
 - **Zahodené merania.** Program vypíše dôvod, aby sa dala nájsť chyba vo formáte, v čísle stanice alebo v senzore.
+
+<a id="vykreslenie"></a>
 
 ## Ako údaje zobraziť v grafe
 

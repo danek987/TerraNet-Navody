@@ -4,7 +4,7 @@ permalink: /podklady/prenos-a-suciastky/
 
 # Prenos údajov a súčiastky
 
-[Späť na úvod TerraNetu](../../README.md)
+[Späť na podklady](../README.md) · [Úvod TerraNetu](../../README.md)
 
 Sonda meria vlhkosť pôdy. **ESP32 prečíta jej hodnotu.** Na pozemku ju môže poslať cez **LoRa** alebo cez **4G**.
 
@@ -94,7 +94,7 @@ Fyzická SIM **Easy** stojí 5 € a obsahuje úvodný kredit 5 € na 30 dní. 
 
 <h2 id="ceny">Súčiastky a ceny</h2>
 
-Ceny s DPH z **11. 12. 2026**, bez dopravy. V každej zostave je aj sonda za 1,50 € a vodiče za 1,25 €. Počíta sa s vlastnými USB káblami a napájaním. [Sonda](https://techfun.sk/produkt/kapacitny-senzor-vlhkosti-pody/) · [Vodiče](https://www.elecom.sk/female-to-female-dupont-line-40-pin-20cm-24awg/)
+Ceny s DPH z **11. 12. 2026**, bez dopravy. V každej zostave je aj sonda za 1,50 € a vodiče za 1,25 €. Počíta sa s vlastnými USB káblami a napájaním. Tabuľka ukazuje štyri konkrétne zostavy. [Sonda](https://techfun.sk/produkt/kapacitny-senzor-vlhkosti-pody/) · [Vodiče](https://www.elecom.sk/female-to-female-dupont-line-40-pin-20cm-24awg/)
 
 | Zostava | Čo k sonde patrí | Spolu |
 |---|---|---:|
@@ -102,6 +102,29 @@ Ceny s DPH z **11. 12. 2026**, bez dopravy. V každej zostave je aj sonda za 1,5
 | **LoRa so súpravou Seeed** | 2× XIAO ESP32S3 + Wio‑SX1262 s anténami, každá po 17,16 €. [MESH24 – RPI‑SEE319](https://mesh24.eu/sk/katalog) | **37,07 €** |
 | **LoRa k dvom školským ESP32** | 2× rádio RFM95W‑868S2R po 8,58 € a 2× anténa po 3,86 €. [TME – rádio](https://www.tme.eu/sk/details/rfm95w-868s2/moduly-rf/hope-microelectronics/rfm95w-868s2r/) · [Drôtik-elektro – anténa](https://www.drotik-elektro.sk/arduino-platforma/3171-nicerf-868mhz-antena-prutova-sw868-zt48-48-mm.html) | **27,63 € + montáž** |
 | **4G so SIM** | 1× Waveshare A7670E za 47,70 € a SIM Telekom Easy za 5 €. Dátový balík sa účtuje zvlášť. [Elecom – Waveshare](https://www.elecom.sk/esp32-s3-a7670e-4g-development-board-lte-cat-1-2g-wifi-bluetooth-telephone-call-sms-gnss-2/) · [Telekom Easy](https://www.telekom.sk/volania/easy) | **55,45 €** |
+
+### Porovnanie ponúk
+
+Ceny za kus alebo uvedené balenie s DPH, bez dopravy. Pri lacných dieloch môže byť výhodnejšia jedna spoločná objednávka. Dostupnosť platí k 11. 12. 2026.
+
+Príklad na skúšku cez USB vychádza na **6,50 € bez dopravy**. Tvorí ho doska DevKitC a vodiče z Elecomu a kapacitná sonda z Drôtik-elektro. Rozpočet počíta s dátovým USB káblom zo školy.
+
+| Súčiastka | Ponuka | Ďalšia možnosť | Použitie |
+|---|---|---|---|
+| **Doska ESP32** | [Elecom – DevKitC, 3,90 €](https://www.elecom.sk/zakladna-vyvojova-doska-esp32-devkitc/) | [Drôtik-elektro – DevKit V1, 7,59 €](https://www.drotik-elektro.sk/arduino-platforma/1581-vyvojova-doska-esp32-devkitv1-30pin-usb-micro.html) · [Techfun – NodeMCU s pinmi, 7,95 €](https://techfun.sk/produkt/vyvojova-doska-node-mcu-esp32-wifi-bluetooth/) | Číta sondu. Piny sa môžu líšiť podľa dosky. |
+| **Doska a LoRa rádio s anténou** | [MESH24 – XIAO ESP32S3 + Wio‑SX1262, 17,16 €](https://mesh24.eu/sk/katalog) | [RLX – rovnaká súprava, 15,98 € (vypredaná)](https://rlx.sk/sk/meshtastic-meshcore/10964-xiao-esp32s3-wio-sx1262-kit-for-meshtastic-lora-se-102010611.html) | Jedna súprava na vysielač a druhá na prijímač. |
+| **LoRa rádio RFM95W pre 868 MHz** | [TME – 8,58 €](https://www.tme.eu/sk/details/rfm95w-868s2/moduly-rf/hope-microelectronics/rfm95w-868s2r/) | [Techfun – 9,90 € (variant 868 MHz vypredaný)](https://techfun.sk/produkt/komunikacny-modul-sx1276-lora-433-868-915-mhz/) | K existujúcej ESP32. Potrebuje montáž a anténu. |
+| **LoRa anténa pre 868 MHz** | [Drôtik-elektro – NiceRF SW868‑ZT48, 3,86 €](https://www.drotik-elektro.sk/arduino-platforma/3171-nicerf-868mhz-antena-prutova-sw868-zt48-48-mm.html) | — | Pre samostatné rádio s vhodným SMA pripojením. |
+| **Doska s 4G modemom A7670E** | [Elecom – 47,70 €](https://www.elecom.sk/esp32-s3-a7670e-4g-development-board-lte-cat-1-2g-wifi-bluetooth-telephone-call-sms-gnss-2/) | — | K doske patrí aj [Telekom Easy – SIM za 5 €](https://www.telekom.sk/volania/easy). |
+| **Vlhkosť pôdy · kapacitná sonda v1.2** | [Drôtik-elektro – 1,35 €](https://www.drotik-elektro.sk/arduino-platforma/4875-podny-analogovy-vlhkomer-s-antikoroznou-sondou-v1.2.html) | [Techfun – 1,50 €](https://techfun.sk/produkt/kapacitny-senzor-vlhkosti-pody/) | Analógový údaj do ESP32. Percentá až po kalibrácii. |
+| **Teplota pôdy · DS18B20 s káblom 1 m** | [Drôtik-elektro – 2,04 €](https://www.drotik-elektro.sk/arduino-platforma/848-vodeodolny-teplomer-pre-jednodoskove-pocitace-ds18b20-1-meter.html) | [Elecom – 1,60 € (zvyčajne 3–7 pracovných dní)](https://www.elecom.sk/ds18b20-s-kablom-v-puzdre/) · [Techfun – 3,75 € (1 m vypredaný)](https://techfun.sk/produkt/original-ds18b20-kabel-1-meter/) | Na dátový vodič patrí rezistor 4,7 kΩ. |
+| **Teplota a vlhkosť vzduchu · DHT22** | [Drôtik-elektro – modul s vodičmi, 6,48 €](https://www.drotik-elektro.sk/arduino-platforma/122956-dht22-senzor-merania-teploty-a-relativnej-vlhkosti.html) | [Techfun – verzia na doske s káblikmi, 6,50 €](https://techfun.sk/produkt/senzor-teploty-a-vlhkosti-dht22/) | Voliteľný vzduchový snímač. |
+| **Teplota a vlhkosť vzduchu · AHT10** | [Elecom – 1,60 €](https://www.elecom.sk/aht10-high-precision-digital-temperature-and-humidity-sensor-measurement-module-i2c-communication/) | — | Lacnejšia alternatíva k DHT22. Používa I²C a vlastnú knižnicu. |
+| **Rezistor 4,7 kΩ** | [Drôtik-elektro – 0,04 €](https://www.drotik-elektro.sk/arduino-platforma/7660-metalizovany-rezistor-4k7-0-25w-1.html) | — | K snímaču DS18B20. |
+| **Prepojovacie vodiče F–F, 40 ks** | [Elecom – 1,25 €](https://www.elecom.sk/female-to-female-dupont-line-40-pin-20cm-24awg/) | [Drôtik-elektro – 1,35 € (na vyžiadanie)](https://www.drotik-elektro.sk/arduino-platforma/835-dupont-kabel-f-f-40x-20-cm.html) | Typ koncoviek závisí od dosky a snímača. |
+| **Nepájivé pole** | [Elecom – 830 bodov, 2,05 €](https://www.elecom.sk/skusobna-nepajiva-doska-830bodov/) | [Techfun – 400 bodov, 1,20 € (vypredané)](https://techfun.sk/produkt/nepajive-pole-400-bodov/) | Na zapojenie a skúšanie na stole. |
+| **Krabička do terénu** | [Drôtik-elektro – IP65, 3,35 €](https://www.drotik-elektro.sk/arduino-platforma/1442-plastova-priemyselna-krabicka-ip65.html) + [PG7, 0,26 €](https://www.drotik-elektro.sk/arduino-platforma/121741-pg7-kablova-vodotesna-prichytka-3-6-5-mm-seda.html) | [Techfun – EMOS IP67, 7,40 €](https://techfun.sk/produkt/emos-rozvodna-krabica-sez-acidur-6455-11p-ip67-4x-pg16-so-svorkami/) | Rozmer krabičky a priechodky závisí od dosky a kábla. |
+| **USB powerbanka, 10 000 mAh** | [Techfun – EMOS BetaQ, 15,25 €](https://techfun.sk/produkt/emos-powerbanka-betaq-10-000-20-000-mah-225-w-cierna/) | [Alza – Onyx Gen2, 15,99 €](https://m.alza.sk/alzapower-onyx-gen2-10000-mah-power-delivery-22-5-w-cierna-d12907561.htm) | Na skúšku mimo dosahu USB napájania. |
 
 <details markdown="block">
 <summary><strong>Detaily k zostavám</strong> · montáž a ďalšie snímače</summary>
@@ -126,39 +149,6 @@ Podľa tejto tabuľky sa dá zistiť, čo treba dokúpiť na ukážku merania ce
 | Prepojovacie vodiče, prípadne nepájivé pole | 1 sada | |
 | Notebook alebo školský počítač | 1 | |
 
-Kryt a samostatné napájanie sú potrebné podľa miesta použitia. Na dlhšie vonkajšie nasadenie koncept TerraGuard ráta s krytím aspoň IP66 a utesnenými priechodkami. [Koncept TerraGuard](../terraguard-projektova-dokumentacia.docx)
+Kryt a samostatné napájanie sú potrebné podľa miesta použitia. Doprava závisí od predajcu a veľkosti objednávky. Na dlhšie vonkajšie nasadenie koncept TerraGuard ráta s krytím aspoň IP66 a utesnenými priechodkami. [Koncept TerraGuard](../terraguard-projektova-dokumentacia.docx)
 
-<details markdown="block">
-<summary><strong>Staršie ponuky</strong> · kryt, napájanie a doprava z 2. decembra</summary>
-
-Porovnanie pôvodných ponúk. Ceny a sklad sa odvtedy mohli zmeniť.
-
-| Súčiastka | LoRa / 4G | Najlacnejšie | Techfun | Elecom | Drôtik-elektro | Alza |
-|---|---:|---|---|---|---|---|
-| LilyGO LoRa32 T3 V1.6.1 (SX1276, 868 MHz) s anténou | 2 / — | **30,75 €** Techfun | [30,75 €](https://techfun.sk/produkt/lilygo-ttgo-lora32-t3-v1-6-1-esp32-lora-sx1276-868-915-mhz-s-oled-displejom/) | — | — | — |
-| Waveshare ESP32-S3 A7670E 4G s anténou | — / 1 | **47,70 €** Elecom | — | [47,70 €](https://www.elecom.sk/esp32-s3-a7670e-4g-development-board-lte-cat-1-2g-wifi-bluetooth-telephone-call-sms-gnss-2/) | — | — |
-| Kapacitná sonda na skúšku | 1 / 1 | **1,50 €** Techfun | [1,50 €](https://techfun.sk/produkt/kapacitny-senzor-vlhkosti-pody/) | — | — | — |
-| Sada vodičov Dupont F–F, 20 cm | 1 / 1 | **1,25 €** Elecom | [2,20 €](https://techfun.sk/produkt/kabliky-40-kusov-20-cm/) | [1,25 €](https://www.elecom.sk/female-to-female-dupont-line-40-pin-20cm-24awg/) | [1,35 € (na vyžiadanie)](https://www.drotik-elektro.sk/arduino-platforma/835-dupont-kabel-f-f-40x-20-cm.html) | — |
-| Vonkajšia krabička s priechodkou | 1 / 1 | **3,61 €** Drôtik-elektro | [7,40 € krabička](https://techfun.sk/produkt/emos-rozvodna-krabica-sez-acidur-6455-11p-ip67-4x-pg16-so-svorkami/) + [0,18–0,95 € priechodka](https://techfun.sk/produkt/prechodky-pre-kable-cierne-rozne-velkosti-ip68/) | — | [3,35 € krabička](https://www.drotik-elektro.sk/arduino-platforma/1442-plastova-priemyselna-krabicka-ip65.html) + [0,26 € PG7](https://www.drotik-elektro.sk/arduino-platforma/121741-pg7-kablova-vodotesna-prichytka-3-6-5-mm-seda.html) | — |
-| USB powerbanka, 10 000 mAh | 1 / 1 | **15,99 €** Alza | [cca 19 €](https://techfun.sk/produkt/emos-powerbanka-betaq-10-000-20-000-mah-225-w-cierna/) | — | — | [15,99 €](https://m.alza.sk/alzapower-onyx-gen2-10000-mah-power-delivery-22-5-w-cierna-d12907561.htm) |
-
-### Starší rozpočet do terénu
-
-| Zostava s jednou sondou | Kde sú položky dostupné | Spolu s uvedenou dopravou |
-|---|---|---:|
-| LoRa, jedna objednávka | Všetko z Techfunu | cca 91,78–92,55 € |
-| LoRa, dva obchody | Súčiastky z Techfunu, powerbanka z Alzy do AlzaBoxu | cca 90,62–91,39 € |
-| LoRa, lacnejší kryt | Dosky, sonda a vodiče z Techfunu, kryt a priechodka z Drôtik-elektro, powerbanka z Alzy | 86,65 € + doprava Drôtik-elektro |
-| 4G, zoskupený nákup | Doska a vodiče z Elecomu, sonda, kryt, priechodka a powerbanka z Techfunu, Easy v predajni Telekomu | cca 89,28–90,05 € |
-| 4G, lacnejší kryt | Doska a vodiče z Elecomu, sonda z Techfunu, kryt a priechodka z Drôtik-elektro, powerbanka z Alzy, Easy v predajni Telekomu | 84,15 € + doprava Drôtik-elektro |
-
-### Doprava
-
-| Obchod | Výdajné miesto alebo box | Kuriér na adresu |
-|---|---|---|
-| [Techfun](https://techfun.sk/sposob-platby-a-dorucenia/) | GLS ParcelShop 2,75 €, Packeta 2,99 €. Obe možnosti zdarma nad 50 €. | GLS 3,95 €, zdarma nad 80 € |
-| [Elecom](https://www.elecom.sk/doprava-a-platba/) | Packeta 4,50 €, zdarma nad 50 € | DPD 4,50 €, zdarma nad 50 € |
-| [Drôtik-elektro](https://www.drotik-elektro.sk/doprava-tovaru.htm) | Packeta alebo GLS ParcelShop/ParcelBox. Cenu treba overiť v košíku. | Cena v košíku |
-| [Alza](https://www.alza.sk/dorucenie) | AlzaBox od 1,85 € pri platbe vopred | Štandardne 3,58 € |
-
-</details>
+[Doprava Techfun](https://techfun.sk/sposob-platby-a-dorucenia/) · [Doprava Elecom](https://www.elecom.sk/doprava-a-platba/) · [Doprava Drôtik-elektro](https://www.drotik-elektro.sk/doprava-tovaru.htm) · [Doprava Alza](https://www.alza.sk/dorucenie)
