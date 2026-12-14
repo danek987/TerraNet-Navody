@@ -187,3 +187,101 @@ body {
 .markdown-body details > ol > li::marker {
   content: counter(terranet-step) ". ";
 }
+
+.markdown-body .terranet-nav ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.markdown-body .terranet-nav li {
+  margin: 0;
+}
+
+.markdown-body .terranet-nav a {
+  display: grid;
+  min-height: 48px;
+  place-items: center;
+  padding: 8px 12px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.markdown-body .terranet-nav a:hover {
+  background: var(--panel-hover);
+  border-color: var(--link);
+}
+
+.markdown-body .terranet-flow {
+  margin: 20px 0;
+  padding: clamp(12px, 3vw, 22px);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.terranet-flow-track {
+  display: grid;
+  gap: 8px;
+}
+
+.terranet-flow-node {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  padding: 14px;
+  background: var(--page);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.terranet-flow-node strong {
+  font-size: 1.05rem;
+}
+
+.terranet-flow-node span {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.terranet-flow-link {
+  align-self: center;
+  color: var(--link);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.terranet-flow-link::after {
+  content: "↓" / "";
+  display: block;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.terranet-flow-next {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border);
+  color: var(--muted);
+}
+
+.terranet-flow-next strong {
+  color: var(--text);
+}
+
+@media (min-width: 800px) {
+  .terranet-flow-track {
+    grid-template-columns: minmax(0, 1fr) max-content minmax(0, 1fr) max-content minmax(0, 1fr);
+  }
+
+  .terranet-flow-link::after {
+    content: "→" / "";
+  }
+}

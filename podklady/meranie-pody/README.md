@@ -4,14 +4,25 @@ permalink: /podklady/meranie-pody/
 
 # Meranie parametrov pôdy
 
-[Späť na úvod TerraNetu](../../README.md)
+[Späť na podklady](../README.md) · [Úvod TerraNetu](../../README.md)
 
 Na začiatok stačia dva základné parametre pôdy: **vlhkosť** a **teplota**. Obidva sa dajú merať lacnými snímačmi, ktoré sa pripoja priamo k doskám zo stránky [Prenos údajov a súčiastky](../prenos-a-suciastky/README.md). Ceny sú s DPH podľa ponuky Techfunu z **8. 12. 2026**.
+
+<nav class="terranet-nav" aria-label="Časti podkladu">
+  <ul>
+    <li><a href="#senzory">Snímače</a></li>
+    <li><a href="#piny-dosky">Zapojenie</a></li>
+    <li><a href="#kontrola-merania">Skúška merania</a></li>
+    <li><a href="#dalsie-merania">Ďalšie parametre</a></li>
+  </ul>
+</nav>
 
 | Parameter | Prečo ho merať | Snímač | Cena |
 |---|---|---|---:|
 | Vlhkosť pôdy | Ukáže, či je pôda suchá a rastliny potrebujú vodu. | [Kapacitná sonda v1.2](https://techfun.sk/produkt/kapacitny-senzor-vlhkosti-pody/) | 1,50 € |
 | Teplota pôdy | Ukáže mráz a prehriatie. Pomôže vysvetliť zmeny vo vlhkosti. | [DS18B20 vo vodotesnom puzdre, kábel 1 m](https://techfun.sk/produkt/original-ds18b20-kabel-1-meter/) | 3,75 € |
+
+<a id="senzory"></a>
 
 ## Ako snímače fungujú
 
@@ -39,6 +50,8 @@ Na jeden dátový vodič sa dá pripojiť viac snímačov DS18B20. Každý má v
 
 </details>
 
+<a id="piny-dosky"></a>
+
 ## Zapojenie
 
 [![Zapojenie kapacitnej sondy a snímača DS18B20 k doske ESP32. Rezistor 4,7 kΩ je medzi dátovým vodičom a 3V3.](./schema-zapojenia.png)](./schema-zapojenia.png)
@@ -65,6 +78,8 @@ Sonda vlhkosti dáva napätie, ktoré ESP32 prečíta funkciou `analogRead()`. P
 
 Ukladaj aj nameranú surovú hodnotu, nielen percentá. Pri novej kalibrácii sa tak staré merania dajú prepočítať. Čo má obsahovať jedno meranie: [Spracovanie údajov](../spracovanie-udajov/README.md).
 
+<a id="kontrola-merania"></a>
+
 ## Ako meranie overiť
 
 | Snímač | Skúška | Očakávaný výsledok |
@@ -77,6 +92,8 @@ Ukladaj aj nameranú surovú hodnotu, nielen percentá. Pri novej kalibrácii sa
 **Najprv na stole, potom vonku.** Snímače najprv vyskúšaj s doskou cez USB a kvetináčom. Až keď merania dávajú zmysel, daj ich do krytu a na pozemok.
 
 </blockquote>
+
+<a id="dalsie-merania"></a>
 
 ## Ďalšie parametre pôdy
 
