@@ -17,9 +17,14 @@ Na začiatok stačia tieto informácie:
 - **Spustenie** – čo treba nainštalovať a ako si vyskúšať to, čo už funguje.
 - **Stav projektu** – čo je hotové a čo je ešte plánované. Podľa potreby pridaj autorov alebo odkazy na podklady.
 
-## Krátky príklad README
+## README zo skutočných projektov
 
-Toto je celý príklad pre jednoduchý web so školským rozvrhom. Názvy priečinkov si uprav podľa vlastného projektu.
+- Príklad stromu priečinkov, tabuľky súčiastok a zapojenia ESP32. [Soil Condition Monitor](https://github.com/ansah-joshua/Soil-Condition-Monitor#project-structure)
+- Príklad opisu, ako merania prejdú medzi dvoma ESP32 a potom do Google Tabuliek. Nájdeš tam aj ukážku prenášaných údajov. [Smart Greenhouse Monitoring System](https://github.com/Dama-27/GreenHouse_project#data-flow-and-format)
+
+## Ukážka zápisu README
+
+Takto môže vyzerať obsah súboru `README.md` pre jednoduchý web so školským rozvrhom. V ukážke vidíš priamo zápis v Markdowne.
 
 ````markdown
 # Školský rozvrh
@@ -45,17 +50,12 @@ skolsky-rozvrh/
 Týždenný rozvrh je hotový. Prepínanie medzi triedami je plánované.
 ````
 
-## Odkazy a príklady
+## Ďalšie odkazy
 
 - Upraviteľná šablóna s náhľadom výsledku. [Make a README](https://www.makeareadme.com/#template)
 - Hotové README z rôznych projektov. [Awesome README](https://github.com/matiassingers/awesome-readme)
 - Príklad stromu súborov a priečinkov v skutočnom repozitári. [Project Template](https://github.com/rodrigo-j-goncalves/project-template)
 - Prehľad značiek s ukážkami zápisu aj výsledku. [GitHub Docs – základy Markdownu](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-
-### README zo skutočných projektov
-
-- Príklad stromu priečinkov, tabuľky súčiastok a zapojenia ESP32. [Soil Condition Monitor](https://github.com/ansah-joshua/Soil-Condition-Monitor#project-structure)
-- Príklad opisu, ako merania prejdú medzi dvoma ESP32 a potom do Google Tabuliek. Nájdeš tam aj ukážku prenášaných údajov. [Smart Greenhouse Monitoring System](https://github.com/Dama-27/GreenHouse_project#data-flow-and-format)
 
 ## Markdown v praxi
 
