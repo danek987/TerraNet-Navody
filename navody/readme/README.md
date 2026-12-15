@@ -67,6 +67,70 @@ Týždenný rozvrh je hotový. Prepínanie medzi triedami je plánované.
 
 Jedna spätná úvodzovka na každej strane zvýrazní názov súboru alebo krátky príkaz, napríklad `index.html`. Strom priečinkov alebo viacriadkový kód vlož medzi dva riadky s tromi spätnými úvodzovkami. Vďaka tomu zostanú čiary a medzery zarovnané.
 
+### Tabuľka
+
+Znak `|` oddeľuje stĺpce. Riadok s `---` oddeľuje hlavičku od údajov. Zápis `---:` zarovná stĺpec doprava, čo sa hodí pri číslach. Pred tabuľkou nechaj prázdny riadok.
+
+```markdown
+| Predmet | Počet hodín |
+| --- | ---: |
+| Matematika | 4 |
+| Informatika | 2 |
+```
+
+| Predmet | Počet hodín |
+| --- | ---: |
+| Matematika | 4 |
+| Informatika | 2 |
+
+Ak chceš zobraziť samotný znak `|` v bunke, napíš `\|`.
+
+### Zoznam úloh
+
+Použi `[x]` pri hotovej položke a `[ ]` pri otvorenej. Pred hranatými zátvorkami je pomlčka a medzera.
+
+```markdown
+- [x] Pridať týždenný rozvrh
+- [ ] Doplniť prepínanie tried
+```
+
+- [x] Pridať týždenný rozvrh
+- [ ] Doplniť prepínanie tried
+
+### Citácia a vnorený zoznam
+
+Znak `>` zvýrazní citáciu alebo poznámku. Odsadená odrážka patrí pod položku o úroveň vyššie.
+
+```markdown
+> Rozvrh sa počas roka môže meniť.
+
+- Pondelok
+  - Matematika
+  - Informatika
+```
+
+> Rozvrh sa počas roka môže meniť.
+
+- Pondelok
+  - Matematika
+  - Informatika
+
+### Blok kódu
+
+Napíš tri spätné úvodzovky pred ukážku aj za ňu. Za prvú trojicu môžeš pridať názov jazyka, napríklad `html`. GitHub potom zvýrazní jeho syntax. Pre strom súborov použi `text`.
+
+````markdown
+```html
+<h1>Školský rozvrh</h1>
+```
+````
+
+```html
+<h1>Školský rozvrh</h1>
+```
+
+Ďalšie možnosti formátovania vrátane zarovnania stĺpcov a formátovania kódu opisuje dokumentácia GitHubu. [Tabuľky](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables) · [Bloky kódu](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks)
+
 ## Ako uložiť README cez GitHub
 
 V tímovom repozitári vytvor vetvu z `main`, napríklad `docs/readme`. Otvor existujúci súbor cez ceruzku alebo použi **Add file → Create new file** a zadaj názov `README.md`. Na karte **Preview** skontroluj nadpisy, odkazy a strom súborov. Ulož zmenu cez **Commit changes** a otvor pull request do `main`, aby ju spolužiak mohol skontrolovať. [Postup v prehliadači](../../github/README.md) · [Postup v termináli](../../github/terminal/README.md)
