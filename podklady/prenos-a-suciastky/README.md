@@ -151,4 +151,5 @@ Podľa tejto tabuľky sa dá zistiť, čo treba dokúpiť na ukážku merania ce
 
 Kryt a samostatné napájanie sú potrebné podľa miesta použitia. Doprava závisí od predajcu a veľkosti objednávky. Na dlhšie vonkajšie nasadenie koncept TerraGuard ráta s krytím aspoň IP66 a utesnenými priechodkami. [Koncept TerraGuard](../terraguard-projektova-dokumentacia.docx)
 
+
 [Doprava Techfun](https://techfun.sk/sposob-platby-a-dorucenia/) · [Doprava Elecom](https://www.elecom.sk/doprava-a-platba/) · [Doprava Drôtik-elektro](https://www.drotik-elektro.sk/doprava-tovaru.htm) · [Doprava Alza](https://www.alza.sk/dorucenie)
