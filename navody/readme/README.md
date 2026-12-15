@@ -52,6 +52,11 @@ Týždenný rozvrh je hotový. Prepínanie medzi triedami je plánované.
 - Príklad stromu súborov a priečinkov v skutočnom repozitári. [Project Template](https://github.com/rodrigo-j-goncalves/project-template)
 - Prehľad značiek s ukážkami zápisu aj výsledku. [GitHub Docs – základy Markdownu](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
+### README zo skutočných projektov
+
+- Príklad stromu priečinkov, tabuľky súčiastok a zapojenia ESP32. [Soil Condition Monitor](https://github.com/ansah-joshua/Soil-Condition-Monitor#project-structure)
+- Príklad opisu, ako merania prejdú medzi dvoma ESP32 a potom do Google Tabuliek. Nájdeš tam aj ukážku prenášaných údajov. [Smart Greenhouse Monitoring System](https://github.com/Dama-27/GreenHouse_project#data-flow-and-format)
+
 ## Markdown v praxi
 
 | Zápis v súbore | Výsledok |
