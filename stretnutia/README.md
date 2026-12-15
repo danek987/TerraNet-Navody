@@ -45,3 +45,27 @@ permalink: /stretnutia/
 Organizácia
 - Discord. Jakub a Tomáš zabezpečia prístup pre ďalších dvoch členov.
 - Úlohy. Pre žiakov sa nastaví spoločný spôsob evidencie a sledovania úloh.
+
+## Stretnutie 15. 12. 2026
+
+### Čo sa podarilo
+
+- **Spracovanie údajov.** Na pracovnom stretnutí 14. 12. s pánom Lukanom sa prešli možnosti, ako dostať údaje zo senzora na web. Rozhodlo sa použiť Google Workspace. Spomínali sa aj Apps Script a Data Studio.
+- **GitHub.** Žiaci majú vytvorené účty a existuje úvodná stránka.
+- **Discord.** Pripojili sa aj dvaja členovia, ktorí tam chýbali.
+
+### Čo zostáva otvorené
+
+- **Schéma.** Blokovú schému treba rozdeliť na vysielač a prijímač. Pri vysielači budú senzory, solárne napájanie, batéria, menič a LoRa. Pri prijímači bude LoRa, ESP a pripojenie na Wi‑Fi. Treba doplniť názvy súčastí, diódu a ďalšie ESP.
+- **Súčiastky.** K dispozícii sú 2× ESP. Podľa poznámok treba ešte 2× ESP a senzory na prax. Potrebné súčiastky treba spísať.
+- **Zapojenie na praxi.** Základné zapojenie zatiaľ nevzniklo. Ako prvý krok sa spomenulo pripojiť senzory a zobraziť ich hodnoty aspoň na displeji.
+- **Google Sites a Workspace.** Treba preveriť možnosti tvorby webu vo Workspace vrátane obmedzení JavaScriptu v Google Sites a spôsobu, akým sa namerané údaje dostanú na stránku.
+
+### Do ďalšieho stretnutia
+
+- **16. 12.** preveriť školský Google Workspace a priebežne si ujasniť, čo treba pripraviť v GitHub repozitári.
+- **Vysokoškoláci** si preštudujú možnosti Google Workspace pre projekt.
+- **Do piatku 18. 12.** zozbierať adresy potrebné na ClickUp a poslať ich.
+- Pripraviť a otestovať základné zapojenie so senzormi.
+- Doplniť zoznam súčiastok, ktoré treba zabezpečiť.
+- Poslať žiakom príkladový README, podľa ktorého si môžu nastaviť štruktúru repozitára.
