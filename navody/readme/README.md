@@ -134,3 +134,11 @@ Napíš tri spätné úvodzovky pred ukážku aj za ňu. Za prvú trojicu môže
 ## Ako uložiť README cez GitHub
 
 V tímovom repozitári vytvor vetvu z `main`, napríklad `docs/readme`. Otvor existujúci súbor cez ceruzku alebo použi **Add file → Create new file** a zadaj názov `README.md`. Na karte **Preview** skontroluj nadpisy, odkazy a strom súborov. Ulož zmenu cez **Commit changes** a otvor pull request do `main`, aby ju spolužiak mohol skontrolovať. [Postup v prehliadači](../../github/README.md) · [Postup v termináli](../../github/terminal/README.md)
+
+### Ako vytvoriť podpriečinok
+
+1. Otvor svoju vetvu a klikni na **Add file → Create new file**.
+2. Do poľa pre názov súboru napíš `docs/obrazky/README.md`. Lomka `/` oddeľuje priečinky. V tomto príklade bude priečinok `obrazky` v priečinku `docs`.
+3. Do súboru napíš krátky popis toho, čo bude v priečinku, a ulož ho cez **Commit changes**.
+
+Priečinok sa v repozitári zobrazí po uložení prvého súboru. [Vytvorenie súboru a podpriečinkov na GitHube](https://docs.github.com/en/repositories/working-with-files/managing-files/creating-new-files)
