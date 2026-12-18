@@ -10,6 +10,7 @@ permalink: /podklady/
 
 - [Meranie parametrov pôdy](meranie-pody/README.md)
 - [Spracovanie údajov zo senzorov](spracovanie-udajov/README.md)
+- [Google Workspace pre TerraGuard](google-workspace/README.md)
 - [Prenos údajov a súčiastky](prenos-a-suciastky/README.md)
 
 </nav>
