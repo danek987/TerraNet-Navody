@@ -6,22 +6,22 @@ permalink: /podklady/prenos-a-suciastky/
 
 [Späť na podklady](../README.md) · [Úvod TerraNetu](../../README.md)
 
-Sonda meria vlhkosť pôdy. **ESP32 prečíta jej hodnotu.** Na pozemku ju môže poslať cez **LoRa** alebo cez **4G**.
+Sonda meria vlhkosť pôdy a ESP32 číta jej hodnotu. V [návrhu zo stretnutia 15. 12.](#skola) posiela údaje vysielač cez LoRa do prijímača, ktorý má prístup k Wi-Fi. Nižšie sú aj možnosti zapojenia cez USB a mobilnú sieť.
 
 <nav class="terranet-nav" aria-label="Časti podkladu">
   <ul>
     <li><a href="#schema">Schéma ESP32 + LoRa</a></li>
     <li><a href="#moznosti">Možnosti prenosu</a></li>
     <li><a href="#ceny">Súčiastky a ceny</a></li>
-    <li><a href="#skola">Čo má škola</a></li>
+    <li><a href="#skola">Stav po stretnutí</a></li>
   </ul>
 </nav>
 
 <h2 id="schema">Schéma ESP32 + LoRa</h2>
 
-Príklad pre jednu sondu na pozemku. Výber prenosu je ešte otvorený.
+Návrh zo stretnutia 15. 12. 2026 pre jednu sondu na pozemku. Konkrétne modely súčiastok a spôsob príjmu meraní na webe sa ešte majú overiť.
 
-<figure class="terranet-flow" aria-label="Cesta údaja zo sondy do notebooku a neskôr na web">
+<figure class="terranet-flow" aria-label="Cesta údaja zo sondy cez LoRa a Wi-Fi do Google Workspace">
   <div class="terranet-flow-track">
     <div class="terranet-flow-node">
       <span>Na pozemku</span>
@@ -32,23 +32,23 @@ Príklad pre jednu sondu na pozemku. Výber prenosu je ešte otvorený.
     <div class="terranet-flow-node">
       <span>Pri škole</span>
       <strong>Prijímač</strong>
-      <span>Druhé LoRa rádio zachytí správu. ESP32 ju pošle cez USB.</span>
+      <span>Druhé LoRa rádio zachytí správu. ESP32 ju môže poslať cez Wi-Fi na internet.</span>
     </div>
-    <div class="terranet-flow-link">Dátový USB kábel</div>
+    <div class="terranet-flow-link">Wi-Fi a internet</div>
     <div class="terranet-flow-node">
-      <span>V škole</span>
-      <strong>Notebook</strong>
-      <span>Program prečíta a uloží meranie.</span>
+      <span>Na internete</span>
+      <strong>Google Workspace</strong>
+      <span>Meranie sa môže uložiť do Google Tabuliek a zobraziť v TerraGuarde.</span>
     </div>
   </div>
   <figcaption class="terranet-flow-next"><strong>Neskôr na webe</strong> · Z uloženého času a hodnoty vznikne bod v grafe.</figcaption>
 </figure>
 
-Ukážkový web zatiaľ môže používať vlastné skúšobné hodnoty. Ako bude prijímať dáta cez Google Workspace, je ešte otvorené. [Spracovanie údajov](../spracovanie-udajov/README.md)
+Ukážkový web zatiaľ môže používať skúšobné hodnoty. [Google Workspace](../google-workspace/README.md) · [LoRa spojenie dvoch zariadení](../prilohy/2026-12-15/PointToPoint.png) · [Možnosti topológie siete](../prilohy/2026-12-15/TopologiaSiete2.png)
 
 <blockquote class="terranet-note" markdown="block">
 
-**Na praxi stačí ESP32, sonda a USB kábel.** Notebook môže ukázať, ako sa hodnota zmení po navlhčení pôdy. V tejto zostave ide údaj rovno do notebooku. Percentá vlhkosti majú zmysel po kalibrácii. [Zapojenie sondy](../meranie-pody/README.md) · [Zápis zo stretnutia](../../stretnutia/README.md)
+**Prvá skúška na praxi počíta s ESP32, snímačom a displejom.** Hodnota sa zobrazí priamo na displeji. Notebook cez USB sa hodí na nahratie programu a kontrolu odčítaných údajov. Percentá vlhkosti majú zmysel po kalibrácii. [Zapojenie sondy](../meranie-pody/README.md) · [Zápis zo stretnutia](../../stretnutia/README.md#stretnutie-15-12-2026)
 
 </blockquote>
 
@@ -94,6 +94,17 @@ Fyzická SIM **Easy** stojí 5 € a obsahuje úvodný kredit 5 € na 30 dní. 
 
 <h2 id="ceny">Súčiastky a ceny</h2>
 
+### Zdieľané súpravy Seeed
+
+| Súprava | Kde sa hodí |
+|---|---|
+| **XIAO ESP32S3 + Wio-SX1262** | Má LoRa aj Wi-Fi, takže môže fungovať ako prijímač s prístupom na internet. Dá sa použiť aj na strane vysielača. [Produktový odkaz](https://www.seeedstudio.com/Wio-SX1262-with-XIAO-ESP32S3-p-5982.html) · [Dokumentácia](https://wiki.seeedstudio.com/wio_sx1262_with_xiao_esp32s3_kit/) |
+| **XIAO nRF52840 + Wio-SX1262** | Má LoRa a Bluetooth LE. Je možnosťou pre úsporný vysielač. Pri návrhu prijímača s Wi-Fi by potrebovala ďalšie zariadenie na odoslanie údajov do internetu. [Produktový odkaz](https://www.seeedstudio.com/XIAO-nRF52840-Wio-SX1262-Kit-for-Meshtastic-p-6400.html) · [Dokumentácia](https://wiki.seeedstudio.com/xiao_nrf52840%26_wio_SX1262_kit_for_meshtastic/) |
+
+Prídavné dosky Wio-SX1262 majú v týchto dvoch súpravách odlišné konektory. Pri nákupe samostatného modulu záleží na tom, pre ktorú dosku XIAO je určený. [Porovnanie konektorov od Seeed](https://wiki.seeedstudio.com/wio_sx1262_with_xiao_esp32s3_kit/#hardware-overview)
+
+### Cenové porovnanie zostáv
+
 Ceny s DPH z **11. 12. 2026**, bez dopravy. V každej zostave je aj sonda za 1,50 € a vodiče za 1,25 €. Počíta sa s vlastnými USB káblami a napájaním. Tabuľka ukazuje štyri konkrétne zostavy. [Sonda](https://techfun.sk/produkt/kapacitny-senzor-vlhkosti-pody/) · [Vodiče](https://www.elecom.sk/female-to-female-dupont-line-40-pin-20cm-24awg/)
 
 | Zostava | Čo k sonde patrí | Spolu |
@@ -137,17 +148,17 @@ Príklad na skúšku cez USB vychádza na **6,50 € bez dopravy**. Tvorí ho do
 
 </details>
 
-<h2 id="skola">Čo má škola</h2>
+<h2 id="skola">Stav po stretnutí 15. 12. 2026</h2>
 
-Podľa tejto tabuľky sa dá zistiť, čo treba dokúpiť na ukážku merania cez USB.
+Podľa zápisu mala škola **2 dosky ESP**. V poznámkach sú uvedené ďalšie **2 dosky ESP a snímače na prax**. Konkrétny model dosky ani displeja v zápise uvedený nie je. [Zápis zo stretnutia](../../stretnutia/README.md#stretnutie-15-12-2026)
 
-| Na prax | Počet | Má škola? |
-|---|---:|---|
-| Doska ESP32 | 1 | |
-| Kapacitná sonda vlhkosti pôdy | 1 | |
-| Dátový USB kábel k doske | 1 | |
-| Prepojovacie vodiče, prípadne nepájivé pole | 1 sada | |
-| Notebook alebo školský počítač | 1 | |
+| Časť zostavy | Súčiastky |
+|---|---|
+| **Prvé zapojenie na praxi** | Doska ESP32, snímač a displej. Pre vlhkosť pôdy je príkladom kapacitná sonda, pre teplotu pôdy DS18B20. K stolovej skúške patria vodiče, prípadne nepájivé pole a dátový USB kábel. [Snímače a zapojenie](../meranie-pody/README.md) · [Príklad displeja I²C OLED](https://techfun.sk/produkt/oled-0-91-display-128x32/) |
+| **Vysielač na pozemku** | ESP, snímače, LoRa modul a anténa. Návrh napájania uvádza solárny panel, batériu a napäťový menič. V zápise je aj dióda na doplnenie do schémy. |
+| **Prijímač pri škole** | ESP s Wi-Fi, LoRa modul a anténa. Prijímač zachytí merania z pozemku a má ich cez Wi-Fi odoslať ďalej. |
+
+V pracovnom výkrese sú navyše označené chránená Li‑Pol batéria, nabíjanie, časovač a rezistor 10 kΩ. Ide o položky z návrhu schémy. Konkrétne typy a parametre napájania zostali otvorené. [Pracovný výkres v draw.io](../prilohy/2026-12-15/Untitled%20Diagram.drawio)
 
 Kryt a samostatné napájanie sú potrebné podľa miesta použitia. Doprava závisí od predajcu a veľkosti objednávky. Na dlhšie vonkajšie nasadenie koncept TerraGuard ráta s krytím aspoň IP66 a utesnenými priechodkami. [Koncept TerraGuard](../terraguard-projektova-dokumentacia.docx)
 
