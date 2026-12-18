@@ -2,41 +2,24 @@
 permalink: /podklady/spracovanie-udajov/ukazka-merania/
 ---
 
-# Ukážka od merania po graf
+# Od merania po zobrazenie v TerraGuarde
 
-[Späť na spracovanie údajov](../README.md)
+[Späť na spracovanie údajov](../README.md) · [Ako funguje Google Workspace](../../google-workspace/README.md)
 
-Stanica 1 o 10:30 odmerala vlhkosť pôdy 42,5 %. Takto sa jej meranie dostane na server a do grafu na webe. Ukážka používa možnosť so serverom a databázou, pretože tá zobrazuje graf na webovej stránke.
+Predstavme si, že **sonda 1 o 10:30 namerala vlhkosť pôdy 42,5 %**. Toto je jedna možná cesta tejto hodnoty na web.
 
 ## Cesta jedného merania
 
-**1. Stanica pošle meranie.** Odošle ho na adresu servera ako `POST /data`:
+1. **Sonda meria.** Vysielač pošle hodnotu cez LoRa. Prijímač ju môže cez Wi-Fi poslať ďalej do služby Apps Script.
+2. **Apps Script spracuje údaj.** Overí identifikátor sondy, čas a hodnotu. Platné meranie môže zapísať do Google Tabuliek.
+3. **Google Tabuľky uchovajú meranie.** V tabuľke pribudne jeden riadok.
 
-```json
-{"station": 1, "msg_id": 17, "time": "2026-12-07T10:30:00", "soil_moisture": 42.5, "air_temp": 21.3, "air_humidity": 55, "battery": 3.9}
-```
+   | Sonda | Čas merania | Vlhkosť pôdy |
+   |---|---|---:|
+   | 1 | 10:30 | 42,5 % |
 
-**2. Server meranie skontroluje.** Všetky polia sú vyplnené, stanica 1 existuje, vlhkosť 42,5 % je v rozsahu 0 – 100 a dvojica `station` 1 + `msg_id` 17 ešte v databáze nie je.
+4. **TerraGuard zobrazí údaj v Google Sites.** Na stránke **Domov** môže byť posledné meranie sondy 1 s časom. Na stránke **História** sa rovnaká hodnota ukáže ako bod v grafe a môže sa zobraziť aj medzi záznamami.
 
-**3. Server meranie uloží.** V tabuľke `merania` pribudne jeden riadok:
+![Ukážkový graf vlhkosti pôdy. Bod o 10:30 má hodnotu 42,5 %.](../../google-workspace/ukazkovy-graf.png)
 
-| station | msg_id | time | soil_moisture | air_temp | air_humidity | battery |
-|---:|---:|---|---:|---:|---:|---:|
-| 1 | 17 | 2026-12-07T10:30:00 | 42,5 | 21,3 | 55 | 3,9 |
-
-**4. Server odpovie `200 ulozene`.** Stanica vie, že meranie je v databáze, a môže ho zmazať zo svojej pamäte.
-
-**5. Meranie sa zobrazí v grafe.** Prehliadač otvorí stránku servera, ktorá si vypýta `/graf.png`. Server načíta uložené merania z databázy a nakreslí ich. Nové meranie je posledný bod čiary stanice 1.
-
-[![Graf vlhkosti pôdy stanice 1. Posledný bod zodpovedá novému meraniu s msg_id 17.](../priklad-graf.png)](../priklad-graf.png)
-
-Predchádzajúce štyri body v grafe sú ukážkové hodnoty. Pri CSV je postup rovnaký, len sa v kroku 3 pridá riadok do súboru `data.csv` a graf nakreslí skript `graf_csv.py`.
-
-## Čo sa stane pri chybe
-
-| Situácia | Odpoveď servera | Graf |
-|---|---|---|
-| Stanica nedostala odpoveď a pošle to isté meranie znova (`msg_id` 17). | `200 duplikat` | Bez zmeny, meranie je v databáze iba raz. |
-| Senzor pošle vlhkosť 250 %. | `400` s textom `soil_moisture=250.0 mimo rozsahu 0..100` | Bez zmeny, meranie sa neuloží. |
-
-Formát merania, kontrolu a spustenie servera popisuje stránka [Spracovanie údajov zo senzorov](../README.md).
+Hodnoty sú ukážkové. Pri prvom grafe môžu byť v tabuľke zadané ručne. Spôsob automatického príjmu zo sondy ešte treba overiť.

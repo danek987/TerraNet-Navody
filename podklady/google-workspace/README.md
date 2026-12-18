@@ -45,7 +45,7 @@ Google Workspace je súbor online služieb Googlu na prácu so súbormi, komunik
   <figcaption class="terranet-flow-next">Jedna z možností pre TerraGuard. Spôsob, akým bude prijímač odovzdávať merania, je ešte otvorený.</figcaption>
 </figure>
 
-Napríklad **42,5 % o 10:30 zo sondy 1** je jedna nameraná hodnota. Po uložení zodpovedá jednému riadku v tabuľke. V histórii sa zobrazí ako bod v grafe sondy 1. Na domovskej stránke môže byť tá istá hodnota zobrazená ako posledné meranie. [Zapojenie sondy](../meranie-pody/README.md) · [Prenos cez LoRa](../prenos-a-suciastky/README.md)
+Napríklad **42,5 % o 10:30 zo sondy 1** je jedna nameraná hodnota. Po uložení zodpovedá jednému riadku v tabuľke. V histórii sa zobrazí ako bod v grafe sondy 1. Na domovskej stránke môže byť tá istá hodnota zobrazená ako posledné meranie. [Zapojenie sondy](../meranie-pody/README.md) · [Prenos cez LoRa](../prenos-a-suciastky/README.md) · [Ukážka jedného merania v TerraGuarde](../spracovanie-udajov/ukazka-merania/README.md)
 
 ![Ukážkový čiarový graf. Vlhkosť stúpa zo 40,7 % o 10:10 na 42,5 % o 10:30.](ukazkovy-graf.png)
 
