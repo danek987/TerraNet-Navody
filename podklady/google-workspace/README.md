@@ -2,13 +2,25 @@
 permalink: /podklady/google-workspace/
 ---
 
-# Google Workspace
+# Ako funguje Google Workspace
 
 [Späť na podklady](../README.md)
 
-Google Workspace je súbor online služieb Googlu na prácu so súbormi a spoluprácu. Tu si vyskúšaš, ako z troch hodnôt v **Google Tabuľkách** vznikne graf v **Google Sites** a ako doň pridať ďalší bod cez **Apps Script**. Na začiatok stačí prehliadač a Google účet, ktorý má prístup k týmto službám. Pri školskom účte sa dostupnosť služieb a možnosti zdieľania riadia nastaveniami školy. [Prehľad Google Workspace for Education](https://edu.google.com/workspace-for-education/editions/overview/)
+Google Workspace je súbor online služieb Googlu na prácu so súbormi, komunikáciu a spoluprácu. Google účet určuje, ktoré súbory a služby má človek k dispozícii. Workspace for Education je verzia spravovaná školou. Škola môže pre svoje účty nastavovať dostupné služby a pravidlá zdieľania. Pre TerraGuard z toho využívame najmä ukladanie meraní, ich spracovanie a zobrazenie na webe. [Google Workspace for Education](https://edu.google.com/workspace-for-education/editions/overview/)
 
-## Ako putuje údaj zo sondy na web
+## Akú úlohu má každá služba
+
+| Služba | Ako funguje | Kde sa hodí v TerraGuarde |
+|---|---|---|
+| **Google Disk (Drive)** | Uchováva súbory a spravuje prístup k nim. Tabuľka aj web majú na Disku vlastný súbor a pravidlá zdieľania. | Spoločný prístup k tabuľke meraní, webu a projektovým súborom. |
+| **Google Tabuľky (Sheets)** | Ukladajú hodnoty do buniek. Z riadkov vedia počítať súhrny a vytvárať grafy. | História meraní a výpočet poslednej hodnoty pre každú sondu. |
+| **Google Apps Script** | Spúšťa program napísaný v JavaScripte na serveroch Googlu. Skript môže čítať webové údaje a zapisovať do Tabuliek. | Príjem, kontrola a ukladanie meraní alebo pravidelné načítavanie údajov zo zdroja. |
+| **Google Weby (Sites)** | Tvoria prezentačnú vrstvu. Stránka môže zobrazovať vložený graf, tabuľku alebo externý obsah. | **Domov** pre aktuálny stav, **História** pre grafy a záznamy. |
+| **Google Formuláre (Forms)** | Zbierajú odpovede od ľudí a môžu ich ukladať do pripojenej tabuľky. | Ručné záznamy z terénu, napríklad poznámka o zalievaní či výmene sondy. |
+
+[Úvod do Apps Scriptu](https://developers.google.com/apps-script/overview) · [Odpovede z Formulárov v Tabuľkách](https://support.google.com/docs/answer/2917686) · [Obsah, ktorý sa dá vložiť do Sites](https://support.google.com/sites/answer/90569?hl=sk)
+
+## Ako putuje meranie zo sondy na web
 
 <figure class="terranet-flow" aria-label="Plánovaná cesta merania zo sondy na web">
   <div class="terranet-flow-track">
@@ -27,58 +39,38 @@ Google Workspace je súbor online služieb Googlu na prácu so súbormi a spolup
     <div class="terranet-flow-node">
       <span>V službách Google</span>
       <strong>Apps Script → Tabuľky → Sites</strong>
-      <span>Skript pridá riadok. Tabuľka z neho vykreslí bod v grafe. Sites graf zobrazí.</span>
+      <span>Skript môže pridať riadok. Tabuľka z neho vykreslí bod v grafe. Sites graf zobrazí.</span>
     </div>
   </div>
+  <figcaption class="terranet-flow-next">Jedna z možností pre TerraGuard. Spôsob, akým bude prijímač odovzdávať merania, je ešte otvorený.</figcaption>
 </figure>
 
-Schéma ukazuje plánovanú cestu. Pre prvú skúšku zadáš hodnoty ručne priamo do Tabuliek. Napríklad hodnota **42,5 % o 10:30** bude jeden riadok v tabuľke a jeden bod v grafe. [Zapojenie sondy](../meranie-pody/README.md) · [Prenos cez LoRa](../prenos-a-suciastky/README.md)
-
-## 1. Vytvor tabuľku a čiarový graf
-
-1. Otvor [Google Tabuľky](https://docs.google.com/spreadsheets/) a vytvor prázdnu tabuľku. Súbor pomenuj **TerraGuard – skúška** a hárok dole premenuj na **Merania**. Súbor nájdeš aj na [Disku Google](https://drive.google.com/).
-2. Zadaj údaje z ukážky do buniek `A1:B4`. Stĺpec A nastav cez **Formát → Číslo → Čas**. V stĺpci B nechaj čísla, napríklad `42,5`, a jednotku `%` uveď v hlavičke.
-
-   | Čas | Vlhkosť pôdy (%) |
-   |---|---:|
-   | 10:10 | 40,7 |
-   | 10:20 | 41,8 |
-   | 10:30 | 42,5 |
-
-3. Označ stĺpce A a B a vyber **Vložiť → Graf**. V editore grafu vyber **Čiarový graf**, ponechaj rozsah `A:B` a nastav **Čas** na vodorovnú os a **Vlhkosť pôdy (%)** ako sériu. Rozsah celých stĺpcov zahrnie aj ďalšie riadky.
-
-Ak sa hodnoty s desatinnou čiarkou správajú ako text, skontroluj miestne nastavenie tabuľky alebo použi desatinnú bodku podľa nastaveného regiónu. [Nastavenie regiónu tabuľky](https://support.google.com/docs/answer/58515?hl=en-001) · [Vytvorenie a úprava grafu](https://support.google.com/docs/answer/63824)
+Napríklad **42,5 % o 10:30 zo sondy 1** je jedna nameraná hodnota. Po uložení zodpovedá jednému riadku v tabuľke. V histórii sa zobrazí ako bod v grafe sondy 1. Na domovskej stránke môže byť tá istá hodnota zobrazená ako posledné meranie. [Zapojenie sondy](../meranie-pody/README.md) · [Prenos cez LoRa](../prenos-a-suciastky/README.md)
 
 ![Ukážkový čiarový graf. Vlhkosť stúpa zo 40,7 % o 10:10 na 42,5 % o 10:30.](ukazkovy-graf.png)
 
-## 2. Vlož graf na stránku História
+## Ako sa dajú údaje dostať do Tabuliek
 
-1. V [Google Sites](https://sites.google.com/) otvor skúšobný web. Ak treba, v paneli **Stránky** pridaj stránku **História**.
-2. V pravom paneli vyber **Vloženie → Grafy**. Vyber tabuľku **TerraGuard – skúška**, označ svoj graf a klikni na **Vložiť**.
-3. Klikni na **Zverejniť** a otvor zverejnenú adresu. Pri verejnom webe ju vyskúšaj v anonymnom okne. Pri školskom webe ju vyskúšaj cez účet s právom na prezeranie. Prístup k samotnému webu a prístup k vloženému obsahu sa nastavujú samostatne.
-4. V tabuľke pridaj meranie `10:35` a `42,8`. Over, že pribudol bod v grafe v Tabuľkách, a potom obnov aj zverejnenú stránku Sites. Tento krok ukáže, či sa aktualizuje aj vložený graf.
+| Možnosť | Ako funguje | Predpoklad |
+|---|---|---|
+| **Ručný zápis alebo import CSV** | Hodnoty sa zapíšu priamo do Tabuliek alebo sa načítajú zo súboru. | Vhodné pre skúšobné údaje a jednorazovo prenesené historické merania. |
+| **Google Formuláre** | Každé odoslanie formulára môže pridať odpoveď do pripojenej tabuľky. | Záznam vypĺňa človek, napríklad pri údržbe sondy. [Ukladanie odpovedí](https://support.google.com/docs/answer/2917686) |
+| **Prijímač alebo počítač pošle meranie do Apps Scriptu** | Webová aplikácia Apps Script prijme požiadavku HTTP POST. Skript spracuje obsah a zapíše riadok. | Zariadenie má internet a môže použiť zvolený spôsob prístupu. Zapisovanie má byť dostupné iba oprávnenému zdroju. [Webové aplikácie](https://developers.google.com/apps-script/guides/web) |
+| **Apps Script si údaje vyžiada** | Skript sa spustí v nastavenom intervale, načíta údaje napríklad vo formáte JSON a doplní tabuľku. | Meranie už musí byť dostupné cez webové rozhranie API. [Prístup k externému API](https://developers.google.com/apps-script/guides/services/external) · [Časové spúšťače](https://developers.google.com/apps-script/guides/triggers/installable) |
+| **Program zapisuje cez Google Sheets API** | Vlastný program, napríklad na notebooku pripojenom k prijímaču, cez rozhranie Google pridá hodnoty do tabuľky. | Program má nastavené prihlásenie a povolenie na zápis. [Google Sheets API](https://developers.google.com/workspace/sheets/api/reference/rest/v4/spreadsheets.values/append) |
 
-[Prvé kroky v Google Sites s obrázkami](https://support.google.com/a/users/answer/9310491?hl=en) · [Vkladanie grafu](https://support.google.com/sites/answer/90569?hl=sk) · [Zverejnenie a zdieľanie](https://support.google.com/sites/answer/6372880?hl=sk)
+Apps Script má limity na počet a dĺžku spustení. Pri výbere záleží aj na počte sond, intervale meraní a na tom, či musí prijímač údaje podržať pri výpadku internetu. Lokálny CSV súbor na notebooku alebo databáza na vlastnom serveri sú ďalšie možnosti ukladania. [Limity Apps Scriptu](https://developers.google.com/apps-script/guides/services/quotas) · [CSV a SQLite v podkladoch TerraNetu](../spracovanie-udajov/README.md)
 
-## 3. Pridaj meranie cez Apps Script
+## Čo môže zobrazovať TerraGuard
 
-V tej istej tabuľke otvor **Rozšírenia → Apps Script**. Vlož do editora tento kód, ulož ho, vyber funkciu `pridajSkusobneMeranie` a klikni na **Spustiť**. Pri prvom spustení skontroluj a potvrď prístup skriptu k tabuľke, ak si ho Google vyžiada.
+| Obsah | Možnosti zobrazenia |
+|---|---|
+| **Posledné meranie na Domove** | Súhrnný hárok môže pre každú sondu ukázať poslednú hodnotu a jej čas. Na vlastné informačné karty sa dá do Sites vložiť webová aplikácia vytvorená cez Apps Script. [Vkladanie webovej aplikácie](https://developers.google.com/apps-script/guides/web#embedding_your_web_app_in_google_sites) |
+| **Graf a záznamy v Histórii** | Sites môže zobraziť graf z Tabuliek, vybraný hárok alebo oboje. Graf ukazuje vývoj, tabuľka ukazuje presné zaznamenané hodnoty. [Vkladanie tabuliek a grafov](https://support.google.com/sites/answer/90569?hl=sk) |
+| **Prehľad s filtrami** | Data Studio umožňuje vytvoriť zostavu s výberom sondy či obdobia a vložiť ju do Sites. Je to možnosť pre rozsiahlejší prehľad. [Google Data Studio](https://docs.cloud.google.com/data-studio/welcome) · [Vloženie zostavy](https://docs.cloud.google.com/data-studio/embed-a-report) |
 
-```javascript
-function pridajSkusobneMeranie() {
-  const harok = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('Merania');
-  if (!harok) {
-    throw new Error('Najprv premenuj hárok na Merania.');
-  }
+## Zdieľanie a čerstvosť údajov
 
-  const casAkoCastDna = (10 * 60 + 40) / (24 * 60);
-  harok.appendRow([casAkoCastDna, 43.1]);
-  harok.getRange(harok.getLastRow(), 1).setNumberFormat('hh:mm');
-}
-```
+**Prístup k webu, grafu a zápisu sú samostatné veci.** Návštevník potrebuje vidieť publikovaný web aj vložený graf. Členovia tímu, ktorí upravujú web alebo tabuľku, potrebujú príslušné práva. Prijímač alebo program potrebuje povolenie posielať údaje do zvoleného rozhrania. Možnosť verejne zdieľať web, graf či rozhranie závisí od nastavení školského účtu. [Zverejnenie a zdieľanie webu](https://support.google.com/sites/answer/6372880?hl=sk) · [Prístup k vloženému obsahu](https://support.google.com/sites/answer/90569?hl=sk)
 
-Po spustení pribudne riadok **10:40 | 43,1**. `appendRow` zapíše čas a vlhkosť do dvoch stĺpcov. Tabuľky ukladajú čas ako časť dňa a formát `hh:mm` ju zobrazí ako hodiny a minúty. Každé spustenie tohto skúšobného skriptu pridá jeden riadok s rovnakou hodnotou. [Skript pripojený k tabuľke](https://developers.google.com/apps-script/guides/bound) · [Funkcia appendRow](https://developers.google.com/apps-script/reference/spreadsheet/sheet#appendrowrowcontents)
-
-## Ako pripojiť skutočné merania
-
-Keď funguje cesta z tabuľky na web, dohodneme sa, aké údaje posiela prijímač. Na prvý prenos stačí identifikátor sondy, čas merania a hodnota vlhkosti. Overíme aj to, či školský účet umožní nasadiť a používať rozhranie na príjem meraní. Jedna možnosť je webová aplikácia v Apps Scripte, ktorá prijatý záznam skontroluje a pridá do tabuľky. Na stránke **História** potom uvidíme priebeh vlhkosti a na **Domov** môžeme zobraziť poslednú hodnotu s časom merania. [Webové aplikácie v Apps Scripte](https://developers.google.com/apps-script/guides/web) · [Spracovanie meraní v TerraNete](../spracovanie-udajov/README.md)
+**Čas merania a čas zobrazenia sa môžu líšiť.** Sonda napríklad odmeria hodnotu o 10:30, prijímač ju odošle neskôr a graf ju ukáže po načítaní nových údajov. Čas posledného merania pri hodnote preto návštevníkovi povie, aký starý je zobrazený údaj.
