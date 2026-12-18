@@ -49,6 +49,11 @@ Napríklad **42,5 % o 10:30 zo sondy 1** je jedna nameraná hodnota. Po uložen�
 
 ![Ukážkový čiarový graf. Vlhkosť stúpa zo 40,7 % o 10:10 na 42,5 % o 10:30.](ukazkovy-graf.png)
 
+<figure>
+  <img src="https://developers.google.com/static/codelabs/apps-script-fundamentals-5/img/45a3e8814ecb07fc.png" alt="Google Tabuľky s dátumami a číselnými hodnotami v stĺpcoch" width="1451" height="553" loading="lazy" decoding="async" style="max-width:100%;height:auto">
+  <figcaption>V ukážke Googlu je vľavo dátum a v ďalších stĺpcoch sú výmenné kurzy. Merania TerraGuardu by mali podobný tvar s časom, sondou a vlhkosťou. <a href="https://developers.google.com/codelabs/apps-script-fundamentals-5">Zdroj snímky: Google Developers</a></figcaption>
+</figure>
+
 ## Ako sa dajú údaje dostať do Tabuliek
 
 | Možnosť | Ako funguje | Predpoklad |
@@ -61,6 +66,11 @@ Napríklad **42,5 % o 10:30 zo sondy 1** je jedna nameraná hodnota. Po uložen�
 
 Apps Script má limity na počet a dĺžku spustení. Pri výbere záleží aj na počte sond, intervale meraní a na tom, či musí prijímač údaje podržať pri výpadku internetu. Lokálny CSV súbor na notebooku alebo databáza na vlastnom serveri sú ďalšie možnosti ukladania. [Limity Apps Scriptu](https://developers.google.com/apps-script/guides/services/quotas) · [CSV a SQLite v podkladoch TerraNetu](../spracovanie-udajov/README.md)
 
+<figure>
+  <img src="https://developers.google.com/static/codelabs/apps-script-fundamentals-1/img/5d653a69a0897adf.png" alt="Ukážka funkcie v Apps Scripte, ktorá pracuje s Google Tabuľkami" width="1280" height="315" loading="lazy" decoding="async" style="max-width:100%;height:auto">
+  <figcaption>Funkcia na snímke používa službu <code>SpreadsheetApp</code> na prácu s tabuľkou. Skript pre TerraGuard by cez túto službu zapisoval prijaté merania. <a href="https://developers.google.com/codelabs/apps-script-fundamentals-1#3">Zdroj snímky: Google Developers</a></figcaption>
+</figure>
+
 ## Čo môže zobrazovať TerraGuard
 
 | Obsah | Možnosti zobrazenia |
@@ -68,6 +78,11 @@ Apps Script má limity na počet a dĺžku spustení. Pri výbere záleží aj n
 | **Posledné meranie na Domove** | Súhrnný hárok môže pre každú sondu ukázať poslednú hodnotu a jej čas. Na vlastné informačné karty sa dá do Sites vložiť webová aplikácia vytvorená cez Apps Script. [Vkladanie webovej aplikácie](https://developers.google.com/apps-script/guides/web#embedding_your_web_app_in_google_sites) |
 | **Graf a záznamy v Histórii** | Sites môže zobraziť graf z Tabuliek, vybraný hárok alebo oboje. Graf ukazuje vývoj, tabuľka ukazuje presné zaznamenané hodnoty. [Vkladanie tabuliek a grafov](https://support.google.com/sites/answer/90569?hl=sk) |
 | **Prehľad s filtrami** | Data Studio umožňuje vytvoriť zostavu s výberom sondy či obdobia a vložiť ju do Sites. Je to možnosť pre rozsiahlejší prehľad. [Google Data Studio](https://docs.cloud.google.com/data-studio/welcome) · [Vloženie zostavy](https://docs.cloud.google.com/data-studio/embed-a-report) |
+
+<figure>
+  <a href="https://content.bluehost.com/bluehost/img/bh-portal/email_tab/gws-sites-insert-google-files.png"><img src="https://content.bluehost.com/bluehost/img/bh-portal/email_tab/gws-sites-insert-google-files.png" alt="Panel Insert v Google Sites s možnosťami Sheets, Forms a Charts" width="275" height="925" loading="lazy" decoding="async" style="max-width:100%;width:auto;height:auto;max-height:640px"></a>
+  <figcaption>Panel <strong>Vloženie</strong> v editore Sites. Voľby <strong>Sheets</strong> a <strong>Charts</strong> sprístupňujú na webe tabuľku alebo samotný graf. <a href="https://www.bluehost.com/help/article/bh-gws-how-to-use-google-site">Zdroj snímky: Bluehost</a> · <a href="https://support.google.com/sites/answer/90569?hl=sk">Pomocník Google Sites</a></figcaption>
+</figure>
 
 ## Zdieľanie a čerstvosť údajov
 
