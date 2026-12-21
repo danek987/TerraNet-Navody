@@ -1,0 +1,578 @@
+[
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 00:00:00",
+        "teplota": 19.6,
+        "vlhkost": 52
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 00:15:00",
+        "teplota": 19.5,
+        "vlhkost": 52
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 00:30:00",
+        "teplota": 19.6,
+        "vlhkost": 52
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 00:45:00",
+        "teplota": 19.6,
+        "vlhkost": 53
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 01:00:00",
+        "teplota": 19.5,
+        "vlhkost": 53
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 01:15:00",
+        "teplota": 19.9,
+        "vlhkost": 53
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 01:30:00",
+        "teplota": 20.5,
+        "vlhkost": 52
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 01:45:00",
+        "teplota": 21.2,
+        "vlhkost": 52
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 02:00:00",
+        "teplota": 21.6,
+        "vlhkost": 51
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 02:15:00",
+        "teplota": 21.9,
+        "vlhkost": 50
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 02:30:00",
+        "teplota": 22.1,
+        "vlhkost": 49
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 02:45:00",
+        "teplota": 22.1,
+        "vlhkost": 48
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 03:00:00",
+        "teplota": 22.2,
+        "vlhkost": 47
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 03:15:00",
+        "teplota": 22.2,
+        "vlhkost": 47
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 03:30:00",
+        "teplota": 22.3,
+        "vlhkost": 46
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 03:45:00",
+        "teplota": 22.3,
+        "vlhkost": 46
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 04:00:00",
+        "teplota": 22.5,
+        "vlhkost": 46
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 04:15:00",
+        "teplota": 22.4,
+        "vlhkost": 46
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 04:30:00",
+        "teplota": 22.5,
+        "vlhkost": 46
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 04:45:00",
+        "teplota": 22.5,
+        "vlhkost": 45
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 05:00:00",
+        "teplota": 22.6,
+        "vlhkost": 44
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 05:15:00",
+        "teplota": 22.6,
+        "vlhkost": 44
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 05:30:00",
+        "teplota": 22.6,
+        "vlhkost": 43
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 05:45:00",
+        "teplota": 22.1,
+        "vlhkost": 45
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 06:00:00",
+        "teplota": 21.4,
+        "vlhkost": 45
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 06:15:00",
+        "teplota": 21.1,
+        "vlhkost": 46
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 06:30:00",
+        "teplota": 20.9,
+        "vlhkost": 46
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 06:45:00",
+        "teplota": 20.8,
+        "vlhkost": 46
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 07:00:00",
+        "teplota": 20.8,
+        "vlhkost": 47
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 07:15:00",
+        "teplota": 20.5,
+        "vlhkost": 46
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 07:30:00",
+        "teplota": 20.1,
+        "vlhkost": 47
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 07:45:00",
+        "teplota": 20.1,
+        "vlhkost": 47
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 08:00:00",
+        "teplota": 20.1,
+        "vlhkost": 47
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 08:15:00",
+        "teplota": 20.2,
+        "vlhkost": 48
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 08:30:00",
+        "teplota": 20.2,
+        "vlhkost": 48
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 08:45:00",
+        "teplota": 20.3,
+        "vlhkost": 48
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 09:00:00",
+        "teplota": 20.3,
+        "vlhkost": 48
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 09:15:00",
+        "teplota": 20.3,
+        "vlhkost": 48
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 09:30:00",
+        "teplota": 20.3,
+        "vlhkost": 48
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 09:45:00",
+        "teplota": 20.4,
+        "vlhkost": 48
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 10:00:00",
+        "teplota": 20.5,
+        "vlhkost": 48
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 10:15:00",
+        "teplota": 21.1,
+        "vlhkost": 49
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 10:30:00",
+        "teplota": 21.8,
+        "vlhkost": 48
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 10:45:00",
+        "teplota": 22.6,
+        "vlhkost": 46
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 11:00:00",
+        "teplota": 23.2,
+        "vlhkost": 45
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 11:15:00",
+        "teplota": 23.8,
+        "vlhkost": 45
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 11:30:00",
+        "teplota": 24.2,
+        "vlhkost": 45
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 11:45:00",
+        "teplota": 24.6,
+        "vlhkost": 45
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 12:00:00",
+        "teplota": 24.9,
+        "vlhkost": 45
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 12:15:00",
+        "teplota": 25.1,
+        "vlhkost": 44
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 12:30:00",
+        "teplota": 25.2,
+        "vlhkost": 44
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 12:45:00",
+        "teplota": 25.3,
+        "vlhkost": 43
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 13:00:00",
+        "teplota": 25.3,
+        "vlhkost": 42
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 13:15:00",
+        "teplota": 25.5,
+        "vlhkost": 41
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 13:30:00",
+        "teplota": 25.5,
+        "vlhkost": 41
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 13:45:00",
+        "teplota": 25.5,
+        "vlhkost": 40
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 14:00:00",
+        "teplota": 25.6,
+        "vlhkost": 41
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 14:15:00",
+        "teplota": 25.6,
+        "vlhkost": 43
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 14:30:00",
+        "teplota": 25.5,
+        "vlhkost": 44
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 14:45:00",
+        "teplota": 25.6,
+        "vlhkost": 45
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 15:00:00",
+        "teplota": 25.9,
+        "vlhkost": 45
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 15:15:00",
+        "teplota": 25.5,
+        "vlhkost": 46
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 15:30:00",
+        "teplota": 25.2,
+        "vlhkost": 46
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 15:45:00",
+        "teplota": 25,
+        "vlhkost": 47
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 16:00:00",
+        "teplota": 24.8,
+        "vlhkost": 49
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 16:15:00",
+        "teplota": 24.6,
+        "vlhkost": 50
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 16:30:00",
+        "teplota": 24.4,
+        "vlhkost": 51
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 16:45:00",
+        "teplota": 24.2,
+        "vlhkost": 53
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 17:00:00",
+        "teplota": 24,
+        "vlhkost": 52
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 17:15:00",
+        "teplota": 23.5,
+        "vlhkost": 50
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 17:30:00",
+        "teplota": 23.1,
+        "vlhkost": 49
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 17:45:00",
+        "teplota": 22.8,
+        "vlhkost": 48
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 18:00:00",
+        "teplota": 22.4,
+        "vlhkost": 49
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 18:15:00",
+        "teplota": 22.1,
+        "vlhkost": 49
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 18:30:00",
+        "teplota": 21.8,
+        "vlhkost": 49
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 18:45:00",
+        "teplota": 21.5,
+        "vlhkost": 49
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 19:00:00",
+        "teplota": 21.2,
+        "vlhkost": 49
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 19:15:00",
+        "teplota": 21.1,
+        "vlhkost": 49
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 19:30:00",
+        "teplota": 20.9,
+        "vlhkost": 49
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 19:45:00",
+        "teplota": 20.6,
+        "vlhkost": 49
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 20:00:00",
+        "teplota": 20.4,
+        "vlhkost": 48
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 20:15:00",
+        "teplota": 20.3,
+        "vlhkost": 49
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 20:30:00",
+        "teplota": 20.3,
+        "vlhkost": 50
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 20:45:00",
+        "teplota": 20.3,
+        "vlhkost": 51
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 21:00:00",
+        "teplota": 20.3,
+        "vlhkost": 51
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 21:15:00",
+        "teplota": 20.3,
+        "vlhkost": 53
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 21:30:00",
+        "teplota": 20.3,
+        "vlhkost": 54
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 21:45:00",
+        "teplota": 20.3,
+        "vlhkost": 55
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 22:00:00",
+        "teplota": 20.3,
+        "vlhkost": 55
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 22:15:00",
+        "teplota": 20.2,
+        "vlhkost": 56
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 22:30:00",
+        "teplota": 20.2,
+        "vlhkost": 56
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 22:45:00",
+        "teplota": 20.3,
+        "vlhkost": 56
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 23:00:00",
+        "teplota": 20.2,
+        "vlhkost": 57
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 23:15:00",
+        "teplota": 20.2,
+        "vlhkost": 57
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 23:30:00",
+        "teplota": 20.2,
+        "vlhkost": 57
+    },
+    {
+        "senzor": 1,
+        "cas": "2026-11-01 23:45:00",
+        "teplota": 20.2,
+        "vlhkost": 58
+    }
+]

@@ -5,4 +5,4 @@
 .jekyll-metadata
 .sass-cache/
 _site/
-/google_integracia/app_script_test_data/
+.DS_Store

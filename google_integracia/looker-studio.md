@@ -6,10 +6,12 @@ title: Vizualizácia v Data Studio
 
 [Úvod integrácie](./) · [Späť: test zápisu](test-upload.html)
 
+
+
 ## Pripojte zdroj údajov
 
 1. Najprv [zapíšte testovacie merania](test-upload.html), aby mal hárok hlavičku a vzorové hodnoty.
-2. V [Data Studio](https://datastudio.google.com/) vytvorte report a cez **Add data** zvoľte konektor **Google Sheets**. Vyberte svoju tabuľku a hárok `Measurements`; prvý riadok použite ako hlavičku a pridajte zdroj do reportu.
+2. V [Data Studio](https://datastudio.google.com/) vytvorte report a cez **Add data** zvoľte konektor **Google Sheets**. Vyberte svoju tabuľku a hárok `Measurements`; prvý riadok použite ako hlavičku a pridajte zdroj do reportu. Tento krok nie je potrebný, ak vstúpite do Data Studia priamo ze z hárku **Google Sheets** cez **Extensions > Data Studio > Create report**. Video na konci tejto stránky ukazuje práve tento zjednodušený postup.
 3. Vo vlastnostiach zdroja nastavte `cas` na **Date & Time**, `senzor` používajte ako dimenziu (nie súčet identifikátorov) a `teplota` aj `vlhkost` nastavte ako čísla. Vlhkosť už vstupuje v rozsahu 0–100, preto pole nepretypujte na percento očakávajúce hodnoty 0–1.
 
 ## Zostavte grafy a filtre
