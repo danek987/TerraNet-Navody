@@ -1,0 +1,61 @@
+name: Build GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - uses: actions/configure-pages@v5
+        id: pages
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+      - name: Build HTML from Markdown
+        env:
+          JEKYLL_ENV: production
+          PAGES_REPO_NWO: ${{ github.repository }}
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch && "$GITHUB_REF" == refs/heads/main ]]; then
+            base_path="$PAGES_BASE_PATH"
+          else
+            base_path="/${GITHUB_REPOSITORY#*/}"
+            if [[ "$base_path" == "/${GITHUB_REPOSITORY_OWNER}.github.io" ]]; then
+              base_path=""
+            fi
+          fi
+          bundle exec jekyll build --baseurl "$base_path"
+      - uses: actions/upload-artifact@v4
+        if: github.event_name != 'workflow_dispatch' || github.ref != 'refs/heads/main'
+        with:
+          name: terranet-html
+          path: _site
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
