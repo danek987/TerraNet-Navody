@@ -7,6 +7,7 @@ permalink: /navody/
 [Späť na úvod TerraNetu](../README.md)
 
 - **GitHub**
+  - [Ako napísať README](readme/README.md)
   - [Prvá zmena na GitHube](../github/README.md)
   - [Inštalácia a nastavenie Gitu](../github/git-vscode/README.md)
   - [GitHub cez terminál alebo SSH](../github/terminal/README.md) – klonovanie, vetva, commit a push.

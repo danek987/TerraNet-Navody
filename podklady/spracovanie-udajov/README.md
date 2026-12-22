@@ -25,7 +25,7 @@ Prijaté meranie treba skontrolovať, uložiť a zobraziť v grafe. Ukážeme dv
 | Ako vznikne graf | Skript nakreslí graf z `data.csv`. | Server zobrazí graf na webovej stránke. |
 | Čo musí bežať | Program pri prijímači. | Server, napríklad na Raspberry Pi, školskom počítači alebo hostingu. |
 
-[Ukážka od merania po graf](ukazka-merania/README.md)
+[Ukážka od sondy po web v Google Workspace](ukazka-merania/README.md)
 
 <a id="cesta-merania"></a>
 
