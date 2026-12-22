@@ -1,0 +1,7 @@
+{% assign video_path = '/google_integracia/media/' | append: include.file | relative_url %}
+<figure>
+  <video controls preload="metadata" aria-label="{{ include.title | escape }}" style="max-width: 100%; height: auto">
+    <source src="{{ video_path }}" type="video/mp4">
+  </video>
+  <figcaption><a href="{{ video_path }}">{{ include.title | escape }} (MP4)</a></figcaption>
+</figure>

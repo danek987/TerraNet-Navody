@@ -17,6 +17,8 @@ permalink: /navody/
 - **ClickUp**
   - [Prvá úloha v ClickUpe](../clickup/README.md)
   - [Prepojenie úlohy s GitHub Issue](../clickup/github-issues/README.md)
+- **Google Workspace**
+  - [Integrácia senzorov TerraNet s Google Sheets a Data Studio]({{ '/google_integracia/' | relative_url }})
 
 ## Plánovanie práce a pojmy
 

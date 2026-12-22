@@ -1,0 +1,18 @@
+title: TerraNet
+lang: sk
+theme: jekyll-theme-primer
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - ".env*"
+  - "google_integracia/.env*"
+  - Gemfile
+  - Gemfile.lock
+  - PAGES.md
+  - google_integracia/app_script_test_data
+  - vendor/bundle
