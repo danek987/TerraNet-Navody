@@ -11,6 +11,8 @@ Tento návod ukazuje, ako ukladať merania teploty a relatívnej vlhkosti zo sen
 
 **Senzor TerraNet → HTTPS POST s JSON → Google Apps Script → Google Sheets → Data Studio**
 
+[Skripty a testovacie dáta na GitHube](https://github.com/danek987/TerraNet-Navody/tree/main/google_integracia)
+
 ## Praktický postup
 
 <nav class="terranet-nav" aria-label="Praktický postup" markdown="block">
