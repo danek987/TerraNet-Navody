@@ -8,8 +8,6 @@ permalink: /podklady/google-workspace/
 
 Google Workspace je súbor online služieb Googlu na prácu so súbormi, komunikáciu a spoluprácu. Google účet určuje, ktoré súbory a služby má človek k dispozícii. Workspace for Education je verzia spravovaná školou. Škola môže pre svoje účty nastavovať dostupné služby a pravidlá zdieľania. Pre TerraGuard z toho využívame najmä ukladanie meraní, ich spracovanie a zobrazenie na webe. [Google Workspace for Education](https://edu.google.com/workspace-for-education/editions/overview/)
 
-[Praktický návod na integráciu senzorov s Google Sheets a Data Studio]({{ '/google_integracia/' | relative_url }})
-
 ## Akú úlohu má každá služba
 
 | Služba | Ako funguje | Kde sa hodí v TerraGuarde |
